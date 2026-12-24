@@ -1,0 +1,11 @@
+﻿l_english:
+ USA_wpa: "The Works Progress Administration"
+ MODIFIER_ENERGY_GAIN_FACTOR:0 "Food gain per grain"
+ MODIFIER_ENERGY_SCALE_PER_TRADE_FACTORY_EXPORT_FACTOR:0 "Trade impact on food consumption"
+ MODIFIER_FACTORY_ENERGY_CONSUMPTION:0 "Civilian Food Consumption"
+ MODIFIER_LOCAL_FACTORY_ENERGY_CONSUMPTION:0 "Local Civilian Food Consumption"
+ MODIFIER_LOCAL_FACTORY_ENERGY_CONSUMPTION_PER_INFRASTRUCTURE:0 "Factory Feed Req. Per Infrastructure"
+ country_resource_coal:0 "Grain"
+ local_resources_coal_factor:0 "Grain Gain Efficiency"
+ local_resources_coal_factor_desc:0 "Modifies the amount of grain gained"
+ temporary_state_resource_coal:0 "Grain"

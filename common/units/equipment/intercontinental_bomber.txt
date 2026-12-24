@@ -79,4 +79,4 @@ equipments = {
 		fuel_consumption = 1.25
 
 	}
-}
+}

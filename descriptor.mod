@@ -8,5 +8,5 @@ tags={
 }
 name="The Pound Presidency"
 picture="thumbnail.png"
-supported_version="1.19.4.1"
+supported_version="1.20.2.1"
 remote_file_id="3464682403"

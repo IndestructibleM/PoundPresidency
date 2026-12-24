@@ -114,6 +114,17 @@ guiTypes = {
 #				maxWidth = 155
 #				maxHeight = 20
 #			}
+
+			# The game code still looks up "ideology" in ruling_party_info; it is kept
+			# off-screen because the mod shows the sub-ideology through its own GUI.
+			instantTextboxType = {
+				name = "ideology"
+				position = { x = -5000 y = -5000 }
+				font = "hoi_18mbs"
+				text = ""
+				maxWidth = 1
+				maxHeight = 1
+			}
 			
 			instantTextboxType = {
 				name = "elections"

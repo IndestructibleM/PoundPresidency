@@ -591,9 +591,9 @@ country_event = {
 				}
 				if = {
 					limit = {
-						1346 = { has_state_flag = ng_mobilized }
+						371 = { has_state_flag = ng_mobilized }
 					}
-					1346 = {
+					371 = {
 						create_unit = {
 							division = "name = \"Louisiana National Guard\" division_template = \"National Guard\" start_experience_factor = 0.7" 
 							owner = CSA
@@ -726,16 +726,11 @@ country_event = {
 				limit = {
 					OR = {
 						state = 393
-						state = 1683
-						state = 1684
 						state = 396
 						state = 394
-						state = 1685
 						state = 392
 						state = 395
-						state = 1686
 						state = 391
-						state = 1367
 					}
 				}
 				USB = {
@@ -784,10 +779,7 @@ country_event = {
 			limit = {
 				OR = {
 					state = 369 # two more states join CSA because you are a meanie!
-					state = 1687
 					state = 373
-					state = 1678
-					state = 1679
 				}
 			}
 			CSA = {
@@ -1595,7 +1587,7 @@ country_event = {
 						owner = ROOT
 					}
 				}
-				1346 = {
+				371 = {
 					create_unit = {
 						division = "name = \"I/Free Corps Louisiana\" division_template = \"Free Corps\" start_experience_factor = 0.5" 
 						owner = ROOT
@@ -1771,19 +1763,11 @@ country_event = {
 					limit = {
 						OR = {
 							state = 373
-							state = 1678
-							state = 1679
 							state = 394
-							state = 1685
 							state = 395
-							state = 1686
 							state = 261
-							state = 1681
-							state = 1682
 							state = 396
 							state = 393
-							state = 1683
-							state = 1684
 						}
 					}
 					set_state_flag = bund_midwest
@@ -1855,32 +1839,8 @@ country_event = {
 				limit = {
 					OR = {
 						state = 385
-						state = 1616
-						state = 1617
-						state = 1618
-						state = 1619
-						state = 1620
-						state = 1621
-						state = 1561
 						state = 386
-						state = 1615
-						state = 1564
-						state = 1565
-						state = 1613
-						state = 1415
 						state = 378
-						state = 1624
-						state = 1625
-						state = 1655
-						state = 1562
-						state = 1563
-						state = 1622
-						state = 1623
-						state = 1167
-						state = 1160
-						state = 1636
-						state = 1161
-						state = 1614
 					}
 				}
 				event_target:USA_civil_war_democrats = {
@@ -1967,32 +1927,8 @@ country_event = {
 				limit = {
 					OR = {
 						state = 385
-						state = 1616
-						state = 1617
-						state = 1618
-						state = 1619
-						state = 1620
-						state = 1621
-						state = 1561
 						state = 386
-						state = 1615
-						state = 1564
-						state = 1565
-						state = 1613
-						state = 1415
 						state = 378
-						state = 1624
-						state = 1625
-						state = 1655
-						state = 1562
-						state = 1563
-						state = 1622
-						state = 1623
-						state = 1167
-						state = 1160
-						state = 1636
-						state = 1161
-						state = 1614
 					}
 				}
 				event_target:USA_civil_war_democrats = {
@@ -2108,23 +2044,7 @@ country_event = {
 				OR = {
 					state = 388
 					state = 387
-					state = 1630
-					state = 1631
-					state = 1632
-					state = 1633
-					state = 1634
-					state = 1635
 					state = 381
-					state = 1358
-					state = 1157
-					state = 1158
-					state = 1359
-					state = 1360
-					state = 1361
-					state = 1159
-					state = 1629
-					state = 1180
-					state = 1357
 				}
 			}
 			event_target:USA_civil_war_democrats = {
@@ -2207,58 +2127,10 @@ country_event = {
 			limit = {
 				OR = {
 					state = 379
-					state = 1673
-					state = 1674
-					state = 1626
-					state = 1627
-					state = 1628
-					state = 1566
 					state = 377
-					state = 1641
-					state = 1642
-					state = 1643
-					state = 1644
-					state = 1645
-					state = 1646
-					state = 1647
-					state = 1648
-					state = 1649
-					state = 1650
-					state = 1651
-					state = 1652
-					state = 1653
-					state = 1654
 					state = 380
-					state = 1638
 					state = 376
-					state = 1657
-					state = 1658
-					state = 1659
-					state = 1660
-					state = 1662
-					state = 1663
-					state = 1664
-					state = 1567
-					state = 1353
 					state = 382
-					state = 1355
-					state = 1151
-					state = 1661
-					state = 1352
-					state = 1152
-					state = 1656
-					state = 1153
-					state = 1665
-					state = 1154
-					state = 1155
-					state = 1637
-					state = 1639
-					state = 1640
-					state = 1156
-					state = 1178
-					state = 1179
-					state = 1356
-					state = 1354
 				}
 			}
 			event_target:USA_civil_war_democrats = {
@@ -2341,13 +2213,9 @@ country_event = {
 			limit = {
 				OR = {
 					state = 389
-					state = 1365
 					state = 390
-					state = 1677
-					state = 1366
 					state = 384
 					state = 391
-					state = 1367
 					state = 392
 				}
 			}
@@ -2431,19 +2299,11 @@ country_event = {
 			limit = {
 				OR = {
 					state = 373
-					state = 1678
-					state = 1679
 					state = 394
-					state = 1685
 					state = 395
-					state = 1686
 					state = 261
-					state = 1681
-					state = 1682
 					state = 396
 					state = 393
-					state = 1683
-					state = 1684
 				}
 			}
 			event_target:USA_civil_war_democrats = {
@@ -3062,9 +2922,15 @@ country_event = {
 				}
 				if = {
 					limit = {
-						has_full_control_of_state = 326
+						has_full_control_of_state = 1021
 					}
-					transfer_state = 326
+					transfer_state = 1021
+				}
+				if = {
+					limit = {
+						has_full_control_of_state = 1065
+					}
+					transfer_state = 1065
 				}
 			}
 			if = {
@@ -3140,6 +3006,18 @@ country_event = {
 				FROM = { has_full_control_of_state = 118 }
 			}
 			transfer_state = 118
+		}
+		if = {
+			limit = {
+				FROM = { has_full_control_of_state = 1021 }
+			}
+			transfer_state = 1021
+		}
+		if = {
+			limit = {
+				FROM = { has_full_control_of_state = 1065 }
+			}
+			transfer_state = 1065
 		}
 		if = {
 			limit = {
@@ -3630,6 +3508,10 @@ country_event = {
 				transfer_state = 286
 				transfer_state = 1017
 				transfer_state = 741
+				transfer_state = 1069 
+				transfer_state = 1068 
+				transfer_state = 1066
+				transfer_state = 1067
 			}
 		}
 	}
@@ -3680,8 +3562,12 @@ country_event = {
 			transfer_state = 671
 			transfer_state = 670
 			transfer_state = 286
-			transfer_state = 741
 			transfer_state = 1017
+			transfer_state = 741
+			transfer_state = 1069 
+			transfer_state = 1068 
+			transfer_state = 1066
+			transfer_state = 1067
 	}
 }
 

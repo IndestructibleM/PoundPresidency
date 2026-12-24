@@ -1,0 +1,401 @@
+# Retard file. Don't question it.
+
+shared_focus = {
+	id = USA_accumulated_wealth_tax_act
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_adjusted_compensation_act
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_agricultural_adjustment_act
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_ally_with_the_silver_shirts
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_america_first
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_communal_property_act
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_de_regulate_the_banking_sector
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_democratic_socialism
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_desegregate_the_armed_forces
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_empower_the_huac
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_end_monarchism
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_extend_the_chinese_exclusion_acts
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_fair_labour_standards_act
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_federal_housing_act
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_full_desegregation
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_guarantee_the_american_dream
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_honor_the_confederacy
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_income_tax_reform
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_institute_of_american_sciences
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_invite_foreign_support
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_labour_management_relations_act
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_militia_organization_act
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_national_employment_strategy
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_national_prosperity_program
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_office_of_scientific_research_and_development
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_old_age_pension_act
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_privatize_the_TVA
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_protectionist_tariffs
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_reach_out_to_the_ware_group
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_recruit_the_free_corps
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_reestablish_the_gold_standard
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_rubber_reserve_company
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_send_lindbergh_to_germany
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_shatter_the_empires
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_suspend_the_presecution
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_union_representation_act
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_voter_registration_act
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_war_powers_act
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_work_with_the_bund
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}
+
+shared_focus = {
+	id = USA_worker_management_act
+	icon = GFX_goal_unknown
+	x = 0
+	y = 0
+	cost = 1
+	available = { always = no }
+	completion_reward = { }
+}

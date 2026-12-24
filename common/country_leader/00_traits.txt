@@ -64,6 +64,18 @@ leader_traits = {
 		}
 	}
 
+	dictator2 = {
+		random = no
+		political_power_factor = 0.15
+		subjects_autonomy_gain = -0.5
+		opinion_gain_monthly_same_ideology_factor = 0.5
+		ai_desired_divisions_factor = 0.20
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
 	warrior_code = {
 		random = no
 
@@ -200,6 +212,7 @@ leader_traits = {
 		
 		war_support_factor = 0.05
 		stability_factor = 0.05
+		fascism_drift = 0.05
 
 		ai_will_do = {
 			factor = 1
@@ -221,6 +234,16 @@ leader_traits = {
 		random = no
 		political_power_factor = -0.5
 		stability_factor = -0.1
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	cabinet_crisis_2 = {
+		random = no
+		political_power_factor = -0.05
+		stability_factor = -0.05
 
 		ai_will_do = {
 			factor = 1
@@ -283,6 +306,7 @@ leader_traits = {
 	}
 
 	popular_queen = {
+		sprite = 10
 		random = no
 		stability_factor = 0.15
 		industrial_capacity_factory = 0.05
@@ -295,7 +319,7 @@ leader_traits = {
 
 	heels_nipper = {
 		random = no
-		sprite = 10
+		sprite = 13
 		political_power_factor = -0.1
 		stability_factor = -0.1
 		political_advisor_cost_factor = -0.25
@@ -314,7 +338,7 @@ leader_traits = {
 
 	snuggler = {
 		random = no
-		sprite = 10
+		sprite = 13
 		political_power_factor = -0.1
 		stability_factor = 0.05
 		neutrality_drift = 0.05
@@ -376,6 +400,7 @@ leader_traits = {
 	}
 
 	rearmer = {
+		sprite = 10
 		random = no
 		industrial_capacity_factory = 0.05
 
@@ -748,7 +773,7 @@ leader_traits = {
 
 		equipment_bonus = {
 			mio_cat_eq_all_small_plane = {
-				build_cost_ic = -0.1 
+				build_cost_ic = -0.1
 				instant = yes
 			}
 		}
@@ -759,7 +784,7 @@ leader_traits = {
 		random = no
 		sprite = 13
 
-		local_resources_factor = 0.1 
+		local_resources_factor = 0.1
 		local_resources_oil_factor = 0.1
 
 	}
@@ -1015,7 +1040,7 @@ leader_traits = {
 
 	CHI_jade_marshal = {
 		random = no
-		sprite = 13
+		sprite = 5
 
 		army_attack_factor = 0.05
 		army_defence_factor = 0.05
@@ -1401,7 +1426,7 @@ leader_traits = {
 
 	JAP_nakajima_president = {
 		random = no
-		sprite = 13
+		sprite = 1
 		
 		political_power_factor = -0.1
 
@@ -1441,7 +1466,7 @@ leader_traits = {
 
 	JAP_nissan_president = {
 		random = no
-		sprite = 13
+		sprite = 10
 		
 		industrial_capacity_factory = 0.05
 
@@ -1479,7 +1504,7 @@ leader_traits = {
 
 	JAP_state_shinto_advocate = {
 		random = no
-		sprite = 13 
+		sprite = 5
 
 		army_org_factor = 0.05
 		army_morale_factor = 0.05
@@ -2793,6 +2818,7 @@ leader_traits = {
 	}
 
 	veteran_communist = {
+		sprite = 12
 		random = no
 		stability_factor = 0.05
 		industrial_capacity_factory = 0.05
@@ -2900,6 +2926,15 @@ leader_traits = {
 		neutrality_drift = 0.05
 		war_support_factor = 0.1
 		minimum_training_level = -0.1
+	}
+
+	protector_of_the_people = {
+		random = no
+		political_power_factor = 0.2
+		compliance_growth = 0.05
+		ai_will_do = {
+			factor = 1
+		}
 	}
 
 	militant_socialist = {
@@ -3366,7 +3401,7 @@ leader_traits = {
 		resistance_damage_to_garrison_on_our_occupied_states = 0.1
 		resistance_target_on_our_occupied_states = 0.1
 
-		
+
 	}
 
 	# TURKEY MINISTERS
@@ -3789,7 +3824,6 @@ leader_traits = {
 		drift_defence_factor = 0.1
 		political_power_factor = 0.05
 		mobilization_speed = 0.05
-		# TODO_TA create lvl 2, 3a, 3b and 4
 	}
 	# Haile Selassie - Starting trait + King of Kings
 	king_of_kings_2 = {
@@ -4036,6 +4070,15 @@ leader_traits = {
 		supply_node_range = 0.1
 	}
 
+	ETH_minister_of_the_interior_abate = {
+		random = no
+		sprite = 10
+		trade_opinion_factor = 0.1
+		production_lack_of_resource_penalty_factor = -0.2
+		industry_repair_factor = 0.1
+		supply_node_range = 0.1
+	}
+
 	japanizer = { #Weeb
 		random = no
 		sprite = 13
@@ -4047,6 +4090,14 @@ leader_traits = {
 	anti_unionist_pure_anarchist = {
 		random = no
 		sprite = 13
+		consumer_goods_factor = -0.05
+		production_speed_buildings_factor = 0.1
+		industry_free_repair_factor = 0.15
+	}
+
+	ARG_anti_unionist_pure_anarchist = {
+		random = no
+		sprite = 10
 		consumer_goods_factor = -0.05
 		production_speed_buildings_factor = 0.1
 		industry_free_repair_factor = 0.15
@@ -4675,7 +4726,7 @@ leader_traits = {
 
 	gallo = {
 		random = no
-		sprite = 13
+		sprite = 18
 		send_volunteer_size = 3
 		air_volunteer_cap = 1
 		communism_drift = 0.05
@@ -4752,7 +4803,7 @@ leader_traits = {
 
 	SWI_commander_in_chief = { 
 		random = no
-		sprite = 5
+		sprite = 9
 		experience_gain_army = @chief_experience_gain_high
 		army_defence_factor = 0.15
 		command_power_gain = 0.07
@@ -4898,7 +4949,7 @@ leader_traits = {
 
 	SWI_militaristic_democrat = { #Unlocks Militarization Drive
 		random = no
-		sprite = 9
+		sprite = 13
 		#power_balance_daily = -0.003
 		democratic_drift = 0.03
 		command_power_gain = 0.07
@@ -4916,7 +4967,7 @@ leader_traits = {
 
 	SWI_nationalistic_industrialist = { #Unlocks SWI_defense_fund_drive
 		random = no
-		sprite = 9
+		sprite = 13
 		#power_balance_daily = -0.003
 		neutrality_drift = 0.07
 		production_lack_of_resource_penalty_factor = -0.3
@@ -5485,7 +5536,7 @@ leader_traits = {
 	}
 
 	FIN_technocrat_saarinen = {
-		sprite = 13
+		sprite = 10
 		random = no
 		production_speed_industrial_complex_factor = 0.05
 		research_speed_factor = 0.05
@@ -5922,6 +5973,16 @@ leader_traits = {
 		production_speed_arms_factory_factor = 0.1
 	}
 
+	URG_minister_of_defense = {
+		random = no
+		sprite = 9
+		production_speed_bunker_factor = 0.1
+		production_speed_synthetic_refinery_factor = 0.1
+		production_speed_coastal_bunker_factor = 0.1
+		production_speed_anti_air_building_factor = 0.1
+		production_speed_arms_factory_factor = 0.1
+	}
+
 	SWE_family_oriented_sociologist = { 
 	#200,000 units are ready, with a million more well on the way
 		sprite = 13
@@ -5941,10 +6002,12 @@ leader_traits = {
 	}
 
 	SWE_partners_in_a_dangerous_time_gunnar = {
+		random = no
 		production_speed_industrial_complex_factor = 0.03
 	}
 
 	SWE_partners_in_a_dangerous_time_alva = {
+		random = no
 		stability_factor = 0.02
 	}
 
@@ -5975,7 +6038,7 @@ leader_traits = {
 	}
 
 	SWE_exiled_revolutionaries = {
-		sprite = 3
+		sprite = 7
 		command_cap_increase = @tier2_cp_cap_increase
 		command_power = @tier2_cp_cost
 		army_attack_factor = 0.16
@@ -6446,6 +6509,16 @@ leader_traits = {
 
 	AFG_turkmen_khan = {
 		random = no
+		sprite = 17
+		
+		cavalry_attack_factor = 0.15
+		cavalry_defence_factor = 0.15
+		war_support_factor = 0.1
+
+	}
+
+	KAL_hier_to_the_oirat_realm = {
+		random = no
 		sprite = 13
 		
 		cavalry_attack_factor = 0.15
@@ -6494,7 +6567,7 @@ leader_traits = {
 
 	AFG_father_of_kunduz_trait = {
 		random = no
-		sprite = 13
+		sprite = 10
 		
 		production_speed_buildings_factor = 0.1
 
@@ -6574,7 +6647,7 @@ leader_traits = {
 	}
 
 	PER_head_of_military_police = {
-		sprite = 13
+		sprite = 15
 		random = no
 		intel_network_gain_factor = 0.2
 		agency_upgrade_time = -0.2
@@ -6825,7 +6898,7 @@ leader_traits = {
 
 	IRQ_armenian_oil_magnate = {
 		random = no 
-		sprite = 13
+		sprite = 10
 
 		local_resources_factor = 0.1
 		consumer_goods_factor = -0.1
@@ -6855,6 +6928,15 @@ leader_traits = {
 
 		political_power_factor = 0.1
 		consumer_goods_factor = -0.1
+		stability_factor = -0.05
+	}
+
+	LEB_great_statesman = {
+		random = no 
+		sprite = 13
+
+		political_power_factor = 0.1
+		enemy_justify_war_goal_time = 0.15
 		stability_factor = -0.05
 	}
 
@@ -6960,6 +7042,16 @@ leader_traits = {
 		
 		production_speed_buildings_factor = 0.05
 		political_power_factor = 0.05
+
+	}
+
+	RAJ_khudai_khidmatgar_leader = {
+		random = no 
+		sprite = 13
+		
+		war_support_factor = -0.1
+		stability_factor = 0.05
+		political_power_factor = 0.1
 
 	}
 
@@ -7093,7 +7185,7 @@ leader_traits = {
 	}
 
 	ARG_university_rector = {
-		sprite = 10
+		sprite = 13
 		random = yes
 		research_speed_factor = 0.1
 
@@ -7114,7 +7206,7 @@ leader_traits = {
 	}
 
 	ARG_bolivar_agent = {
-		sprite = 13
+		sprite = 15
 		random = no
 		subversive_activites_upkeep = -0.35
 		war_support_factor = 0.1
@@ -7296,7 +7388,7 @@ leader_traits = {
 	}
 
 	BRA_head_of_political_police = {
-		sprite = 13
+		sprite = 15
 		random = no
 		intel_network_gain_factor = 0.2
 		agency_upgrade_time = -0.2
@@ -7426,6 +7518,7 @@ leader_traits = {
 		neutrality_drift = 0.02
 		air_accidents_factor = 0.05
 		army_speed_factor = 0.02
+		stability_factor = 0.05
 		ai_will_do = {
 			factor = 1
 		}
@@ -7461,6 +7554,13 @@ leader_traits = {
 		army_core_attack_factor = 0.1
 	}
 
+	BRA_head_of_house_orleans_braganza_trait = {
+		random = no
+		neutrality_drift = 0.05
+		political_power_factor = 0.1 
+		justify_war_goal_time = -0.1
+	}
+
 	BRA_coffee_king = {
 		random = no
 		sprite = 10 
@@ -7493,7 +7593,7 @@ leader_traits = {
 	################################
 
 	JUNO_uruguyan_revisionist = {
-		sprite = 10
+		sprite = 13
 		random = no
 		weekly_manpower = 75
 		fascism_drift = 0.1
@@ -7841,7 +7941,7 @@ leader_traits = {
 
 	head_of_the_nkvd_beriya_initial = {
 		random = no
-		sprite = 13
+		sprite = 15
 		stability_factor = -0.05
 		enemy_operative_detection_chance = 0.1
 		enemy_operative_capture_chance_factor = 0.15
@@ -7875,7 +7975,7 @@ leader_traits = {
 	#Kaganovich
 	iron_lazar = {
 		random = no
-		sprite = 13
+		sprite = 6
 		equipment_bonus = {
 			train_equipment = {
 				build_cost_ic = 0.05
@@ -8448,7 +8548,7 @@ leader_traits = {
 	}
 
 	editor = {
-		sprite = 10
+		sprite = 13
 		random = yes
 		political_power_factor = 0.05
 		stability_factor = 0.05
@@ -8659,7 +8759,7 @@ leader_traits = {
 
 	little_rocket_man = {
 		random = no
-		sprite = 14
+		sprite = 2
 
 		ai_will_do = {
 			factor = 1
@@ -9408,7 +9508,7 @@ leader_traits = {
 
 	leftist_independent = {
 		random = no
-		sprite = 13
+		sprite = 5
 		army_morale_Factor = 0.10
 		army_core_attack_factor = 0.05
 		army_core_defence_factor = 0.05
@@ -10365,7 +10465,7 @@ leader_traits = {
 
 	HUN_magyar_nemzeti_bank_president = {
 		random = no
-		sprite = 13
+		sprite = 10
 		production_speed_buildings_factor = 0.05
 		consumer_goods_factor = -0.1
 	}
@@ -10487,6 +10587,13 @@ leader_traits = {
 		sprite = 13
 		war_support_factor = 0.05
 		stability_factor = 0.1
+	}
+
+	HUN_democracy_advocate = {	#doesn't have democratic_reformer's ai block, can be used as generic but should have ai block in advisor instead
+		random = no
+		# Boosts Democracy
+		sprite = 13
+		democratic_drift = 0.1
 	}
 
 	peoples_commisar_of_heavy_industries = {
@@ -10713,6 +10820,22 @@ leader_traits = {
 		}
 	}
 
+	light_aircraft_manufacturer_3 = {
+		random = no
+		equipment_bonus = {
+			small_plane_airframe = {
+				air_agility = 0.2 maximum_speed = 0.1 reliability = 0.05
+			}
+			cv_small_plane_airframe = {
+				air_agility = 0.2 maximum_speed = 0.1 reliability = 0.05
+			}
+		}
+
+		ai_will_do = {
+			factor = 2
+		}
+	}
+
 
 	CAS_manufacturer = {
 		random = no
@@ -10878,6 +11001,21 @@ leader_traits = {
 		}
 	}
 
+	fast_tank_manufacturer_2 = {
+		random = no
+		equipment_bonus = {
+			armor = {
+				maximum_speed = 0.10 
+				soft_attack = 0.05
+				reliability = 0.15
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
 	armored_car_manufacturer = {
 		random = no
 		equipment_bonus = {
@@ -10907,6 +11045,20 @@ leader_traits = {
 		}
 	}
 
+	infantry_tank_manufacturer_2 = {
+		random = no
+		equipment_bonus = {
+			armor = {
+				soft_attack = 0.10
+				armor_value = 0.10
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
 	assault_gun_manufacturer = {
 		random = no
 		equipment_bonus = {
@@ -10922,6 +11074,34 @@ leader_traits = {
 			}
 			heavy_tank_artillery_chassis = {
 				soft_attack = 0.05
+				armor_value = 0.05
+				reliability = 0.05
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	tank_destroyer_manufacturer = {
+		random = no
+		equipment_bonus = {
+			light_tank_destroyer_chassis = {
+				hard_attack = 0.05
+				ap_attack = 0.05
+				armor_value = 0.05
+				reliability = 0.05
+			}
+			medium_tank_destroyer_chassis = {
+				hard_attack = 0.05
+				ap_attack = 0.05
+				armor_value = 0.05
+				reliability = 0.05
+			}
+			heavy_tank_destroyer_chassis = {
+				hard_attack = 0.05
+				ap_attack = 0.05
 				armor_value = 0.05
 				reliability = 0.05
 			}
@@ -11225,6 +11405,14 @@ leader_traits = {
 		}
 	}
 
+	automatic_weapons_manufacturer = {
+		random = no
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
 	support_equipment_manufacturer = {
 		random = no
 
@@ -11235,6 +11423,33 @@ leader_traits = {
 
 	motorized_equipment_manufacturer = {
 		random = no
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	train_equipment_manufacturer = {
+		random = no
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	helicopter_equipment_manufacturer = { #Needs to be tied to a GOT owned check on concern
+		random = no
+		sp_tag_helicopter_speed_factor = 0.25
+
+		equipment_bonus = {
+			helicopter_equipment = {
+				build_cost_ic = -0.10
+				reliability = 0.10
+				defense = 0.1
+				maximum_speed = 0.1
+				instant = yes
+			}
+		}
 
 		ai_will_do = {
 			factor = 1
@@ -11323,7 +11538,7 @@ leader_traits = {
 			train_equipment = {
 				instant = yes
 				build_cost_ic = -0.25
-				reliability = 0.15
+				armor_value = 0.15
 			}
 		}
 		ai_will_do = {
@@ -11416,6 +11631,30 @@ leader_traits = {
 	}
 
 	central_bank = {
+		random = no
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	infrastructure_group = {
+		random = no
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	brewery = {
+		random = no
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	food_distributor = {
 		random = no
 
 		ai_will_do = {
@@ -11581,6 +11820,19 @@ leader_traits = {
 		}
 	}
 
+	energy_supply_company_zse = {
+		random = no
+		
+		consumer_goods_factor = -0.05
+		production_speed_energy_infrastructure_factor = 0.10
+		production_speed_industrial_infrastructure_factor = 0.10
+		out_of_power_impact_factor = 0.25
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
 	electronics_developer = {
 		random = no
 
@@ -11661,7 +11913,7 @@ leader_traits = {
 
 	inventive_genius = {
 		random = no
-		sprite = 10 
+		sprite = 13
 
 		custom_modifier_tooltip = TUR_inventive_genius_electronics_modifier_tt
 		political_power_gain = 0.05
@@ -11693,6 +11945,74 @@ leader_traits = {
 		ai_will_do = {
 			factor = 1
 		}
+	}
+
+	consumer_goods_conglomerate = {
+		random = no
+		equipment_bonus = {
+			infantry_equipment = {
+				build_cost_ic = -0.05
+				instant = yes
+			}
+			support_equipment = {
+				build_cost_ic = -0.05
+				instant = yes
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	industrial_focused_central_bank = {
+		random = no
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	construction_company_shell = { #Blank ver. of construction_company
+		random = no
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	engine_manufacturing_concern = {
+		random = no
+
+		equipment_conversion_speed = 0.25
+
+		equipment_bonus = {
+			small_plane_airframe = {
+				instant = yes
+				build_cost_ic = -0.05
+			}
+		}
+			
+		equipment_bonus = {
+			motorized_equipment = {
+				instant = yes
+				build_cost_ic = -0.05
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	commercial_bank = {
+		random = no
+
+		ai_will_do = {
+			factor = 1
+		}
+		consumer_goods_factor = -0.15
+		trade_opinion_factor = 0.15
 	}
 
 	################################
@@ -11913,7 +12233,7 @@ leader_traits = {
 
 	NOR_conservative_businessman = {
 		random = no 
-		sprite = 10 
+		sprite = 13
 
 		production_speed_buildings_factor = 0.08
 		stability_factor = 0.05
@@ -11974,7 +12294,7 @@ leader_traits = {
 	}
 
 	NOR_fascist_minister_of_supplies = {
-		sprite = 13
+		sprite = 6
 		random = no
 		
 		winter_attrition_factor = -0.1
@@ -12071,6 +12391,7 @@ leader_traits = {
 
 		country_resource_aluminium = 10 
 		production_speed_industrial_complex_factor = 0.1
+		factory_energy_consumption = -0.1
 
 		ai_will_do = {
 			factor = 1
@@ -12082,6 +12403,7 @@ leader_traits = {
 		country_resource_aluminium = 20 
 		production_speed_industrial_complex_factor = 0.15
 		production_speed_infrastructure_factor = 0.1
+		factory_energy_consumption = -0.1
 
 		ai_will_do = {
 			factor = 1
@@ -12114,7 +12436,7 @@ leader_traits = {
 
 	NOR_vigilant_fort_commander = { # For Birger Eriksen (Military High Command)
 		random = no
-		sprite = 5
+		sprite = 9
 
 		coastal_bunker_effectiveness_factor = 0.05
 		land_bunker_effectiveness_factor = 0.1 
@@ -12162,7 +12484,7 @@ leader_traits = {
 
 	inventive_genius = {
 		random = no
-		sprite = 10 
+		sprite = 13
 
 		custom_modifier_tooltip = TUR_inventive_genius_electronics_modifier_tt
 		political_power_gain = 0.05
@@ -12740,7 +13062,7 @@ leader_traits = {
 
 	#Degrelle
 	BEL_fascist_firebrand = { 
-		sprite = 10
+		sprite = 13
 		random = no
 		fascism_drift = 0.10
 		war_support_factor = 0.05
@@ -12788,7 +13110,7 @@ leader_traits = {
 
 	#Burgen
 	BEL_mobilization_proponent = { 
-		sprite = 5
+		sprite = 13
 		random = no
 		mobilization_speed = 0.20
 		conscription_factor = 0.05
@@ -13317,7 +13639,7 @@ leader_traits = {
 
 	GER_stakhonovite_collectivist1 = { #Thalheimer
 		random = no
-		sprite = 13
+		sprite = 10
 
 		industrial_capacity_factory = 0.05
 		local_resources_factor = 0.05
@@ -14055,7 +14377,7 @@ leader_traits = {
 
 	PRC_labor_rights_advocate = {
 		random = no
-		sprite = 13
+		sprite = 10
 		consumer_goods_factor = -0.15
 		industrial_capacity_factory = 0.1
 	}
@@ -14140,7 +14462,7 @@ leader_traits = {
 
 	PRC_quartermaster = {
 		random = no ## Yang Zhicheng
-		sprite = 13
+		sprite = 6
 
 		supply_consumption_factor = -0.1
 		out_of_supply_factor = -0.15
@@ -14156,7 +14478,7 @@ leader_traits = {
 
 	PRC_guerilla_fighter = {
 		random = no ## Li Xiannian
-		sprite = 13
+		sprite = 6
 
 		no_supply_grace = 48
 		supply_consumption_factor = -0.05
@@ -14273,7 +14595,7 @@ leader_traits = {
 
 	PRC_rocket_force = {
 		random = no ## This is Chen Geng
-		sprite = 13
+		sprite = 2
 
 		rocket_attack_factor = 0.15
 		production_speed_rocket_site_factor = 0.05
@@ -14284,7 +14606,7 @@ leader_traits = {
 
 	PRC_second_in_command_to_peng = {
 		random = no ## This is Yang Shangkun
-		sprite = 13
+		sprite = 12
 
 		experience_gain_army_factor = 0.05
 		max_command_power = 15
@@ -14350,7 +14672,7 @@ leader_traits = {
 
 	PRC_organizier_aat = {
 		random = no ## This is Chen Yun
-		sprite = 13
+		sprite = 10
 
 		military_industrial_organization_funds_gain = 0.2
 	}
@@ -14403,7 +14725,7 @@ leader_traits = {
 
 	PRC_zhang_guotao_in_kmt = {
 		random = no ## This is Zhang Guotao when in KMT
-		sprite = 13
+		sprite = 7
 
 		targeted_modifier = {
 			tag = PRC
@@ -14442,6 +14764,89 @@ leader_traits = {
 	}
 
 
+	## NZL Traits ##
+
+	NZL_minister_of_public_works = {
+		sprite = 10
+		random = no
+		production_speed_industrial_complex_factor = 0.1
+		production_speed_infrastructure_factor = 0.1
+		production_speed_rail_way_factor = 0.1
+		production_speed_synthetic_refinery_factor = 0.1
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 1.8
+				date < 1939.1.1
+			}
+		}
+	}
+
+	NZL_social_welfare_architect_trait = {
+		sprite = 13
+		random = no
+		
+		production_speed_industrial_complex_factor = 0.05
+		stability_factor = 0.05
+
+	}
+
+	NZL_pro_american_nationalist_trait = {
+		sprite = 13
+		random = no
+		
+		war_support_factor = 0.05
+		party_popularity_stability_factor = 0.1
+
+	}
+
+	NZL_new_zealand_legionare_trait = {
+		sprite = 13
+		random = no
+		
+		justify_war_goal_time = -0.15
+		conscription_factor = 0.1
+
+	}
+
+	NZL_reserve_bank_governor = {
+		sprite = 13
+		random = no
+		
+		production_speed_buildings_factor = 0.05
+		consumer_goods_factor = -0.05
+		custom_modifier_tooltip = NZL_reserve_bank_governor_tt
+
+	}
+
+	NZL_hydro_electricity_professor = {
+		random = no
+		sprite = 13
+		production_speed_buildings_factor = 0.05
+		research_speed_factor = 0.08
+	}
+
+	NZL_treasury_secretary = {
+		random = no
+		sprite = 10
+		
+		consumer_goods_factor = -0.1
+		production_lack_of_resource_penalty_factor = -0.1
+
+	}
+
+	# Replaces NZL_reserve_bank_governor while the Reserve Bank concern is hired.
+	NZL_reserve_bank_governor_empowered = {
+		random = no
+		sprite = 13
+
+		production_speed_buildings_factor = 0.05
+		consumer_goods_factor = -0.05
+		trade_opinion_factor = 0.1
+		stability_factor = 0.05
+		custom_modifier_tooltip = NZL_reserve_bank_governor_empowered_tt
+	}
 
 
 	### Military Minister Traits
@@ -15846,7 +16251,7 @@ leader_traits = {
 		command_power = @tier1_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_1
+			factor = @air_command_factor_1
 			modifier = {
 				factor = 0
 				command_power < @tier1_cp_cost
@@ -15863,7 +16268,7 @@ leader_traits = {
 		command_power = @tier2_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_2
+			factor = @air_command_factor_2
 			modifier = {
 				factor = 0
 				command_power < @tier2_cp_cost
@@ -15880,7 +16285,7 @@ leader_traits = {
 		command_power = @tier3_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_3
+			factor = @air_command_factor_3
 			modifier = {
 				factor = 0
 				command_power < @tier3_cp_cost
@@ -15899,7 +16304,7 @@ leader_traits = {
 		command_power = @tier1_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_1
+			factor = @air_command_factor_1
 			modifier = {
 				factor = 0
 				command_power < @tier1_cp_cost
@@ -15918,7 +16323,7 @@ leader_traits = {
 		command_power = @tier2_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_2
+			factor = @air_command_factor_2
 			modifier = {
 				factor = 0
 				command_power < @tier2_cp_cost
@@ -15937,7 +16342,7 @@ leader_traits = {
 		command_power = @tier3_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_3
+			factor = @air_command_factor_3
 			modifier = {
 				factor = 0
 				command_power < @tier3_cp_cost
@@ -15955,7 +16360,7 @@ leader_traits = {
 		command_power = @tier1_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_1
+			factor = @air_command_factor_1
 			modifier = {
 				factor = 0
 				command_power < @tier1_cp_cost
@@ -15972,7 +16377,7 @@ leader_traits = {
 		command_power = @tier2_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_2
+			factor = @air_command_factor_2
 			modifier = {
 				factor = 0
 				command_power < @tier2_cp_cost
@@ -15989,7 +16394,7 @@ leader_traits = {
 		command_power = @tier3_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_3
+			factor = @air_command_factor_3
 			modifier = {
 				factor = 0
 				command_power < @tier3_cp_cost
@@ -16007,7 +16412,7 @@ leader_traits = {
 		command_power = @tier1_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_1
+			factor = @air_command_factor_1
 			modifier = {
 				factor = 0
 				command_power < @tier1_cp_cost
@@ -16024,7 +16429,7 @@ leader_traits = {
 		command_power = @tier2_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_2
+			factor = @air_command_factor_2
 			modifier = {
 				factor = 0
 				command_power < @tier2_cp_cost
@@ -16041,7 +16446,7 @@ leader_traits = {
 		command_power = @tier3_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_3
+			factor = @air_command_factor_3
 			modifier = {
 				factor = 0
 				command_power < @tier3_cp_cost
@@ -16060,7 +16465,7 @@ leader_traits = {
 		command_power = @tier1_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_1
+			factor = @air_command_factor_1
 			modifier = {
 				factor = 0
 				command_power < @tier1_cp_cost
@@ -16078,7 +16483,7 @@ leader_traits = {
 		command_power = @tier2_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_2
+			factor = @air_command_factor_2
 			modifier = {
 				factor = 0
 				command_power < @tier2_cp_cost
@@ -16096,7 +16501,7 @@ leader_traits = {
 		command_power = @tier3_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_3
+			factor = @air_command_factor_3
 			modifier = {
 				factor = 0
 				command_power < @tier3_cp_cost
@@ -16115,7 +16520,7 @@ leader_traits = {
 		command_power = @tier1_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_1
+			factor = @air_command_factor_1
 			modifier = {
 				factor = 0
 				command_power < @tier1_cp_cost
@@ -16133,7 +16538,7 @@ leader_traits = {
 		command_power = @tier2_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_2
+			factor = @air_command_factor_2
 			modifier = {
 				factor = 0
 				command_power < @tier2_cp_cost
@@ -16151,7 +16556,7 @@ leader_traits = {
 		command_power = @tier3_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_3
+			factor = @air_command_factor_3
 			modifier = {
 				factor = 0
 				command_power < @tier3_cp_cost
@@ -16168,7 +16573,7 @@ leader_traits = {
 		command_power = @tier1_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_1
+			factor = @air_command_factor_1
 			modifier = {
 				factor = 0
 				command_power < @tier1_cp_cost
@@ -16185,7 +16590,7 @@ leader_traits = {
 		command_power = @tier2_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_2
+			factor = @air_command_factor_2
 			modifier = {
 				factor = 0
 				command_power < @tier2_cp_cost
@@ -16202,7 +16607,7 @@ leader_traits = {
 		command_power = @tier3_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_3
+			factor = @air_command_factor_3
 			modifier = {
 				factor = 0
 				command_power < @tier3_cp_cost
@@ -16221,7 +16626,7 @@ leader_traits = {
 		command_power = @tier1_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_1
+			factor = @air_command_factor_1
 			modifier = {
 				factor = 0
 				command_power < @tier1_cp_cost
@@ -16239,7 +16644,7 @@ leader_traits = {
 		command_power = @tier2_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_2
+			factor = @air_command_factor_2
 			modifier = {
 				factor = 0
 				command_power < @tier2_cp_cost
@@ -16257,7 +16662,7 @@ leader_traits = {
 		command_power = @tier3_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_3
+			factor = @air_command_factor_3
 			modifier = {
 				factor = 0
 				command_power < @tier3_cp_cost
@@ -16274,7 +16679,7 @@ leader_traits = {
 		command_power = @tier1_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_1
+			factor = @air_command_factor_1
 			modifier = {
 				factor = 0
 				command_power < @tier1_cp_cost
@@ -16290,7 +16695,7 @@ leader_traits = {
 		command_power = @tier2_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_2
+			factor = @air_command_factor_2
 			modifier = {
 				factor = 0
 				command_power < @tier2_cp_cost
@@ -16306,7 +16711,7 @@ leader_traits = {
 		command_power = @tier3_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_3
+			factor = @air_command_factor_3
 			modifier = {
 				factor = 0
 				command_power < @tier3_cp_cost
@@ -17030,6 +17435,72 @@ leader_traits = {
 		}
 	}
 
+	navy_chief_naval_gunnery_designer_1 = {
+		random = no
+		sprite = 7
+		naval_light_gun_hit_chance_factor = 0.001
+		naval_heavy_gun_hit_chance_factor = 0.025
+		navy_capital_ship_attack_factor = 0.05
+		shore_bombardment_bonus = 0.05
+		navy_anti_air_attack_factor = 0.02
+		experience_gain_navy = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	navy_chief_naval_gunnery_designer_2 = {
+		random = no
+		sprite = 7
+		naval_light_gun_hit_chance_factor = 0.002
+		naval_heavy_gun_hit_chance_factor = 0.05
+		navy_capital_ship_attack_factor = 0.10
+		navy_anti_air_attack_factor = 0.04
+		shore_bombardment_bonus = 0.10
+		experience_gain_navy = @chief_experience_gain_medium
+
+		command_cap_increase = @tier2_cp_cap_increase
+		command_power = @tier2_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_2
+			modifier = {
+				factor = 0
+				command_power < @tier2_cp_cost
+			}
+		}
+	}
+
+	navy_chief_naval_gunnery_designer_3 = {
+		random = no
+		sprite = 7
+		naval_light_gun_hit_chance_factor = 0.003
+		naval_heavy_gun_hit_chance_factor = 0.075
+		navy_capital_ship_attack_factor = 0.15
+		navy_anti_air_attack_factor = 0.06
+		shore_bombardment_bonus = 0.15
+		experience_gain_navy = @chief_experience_gain_high
+
+		command_cap_increase = @tier3_cp_cap_increase
+		command_power = @tier3_cp_cost
+
+		ai_will_do = {
+			factor = @navy_command_factor_3
+			modifier = {
+				factor = 0
+				command_power < @tier3_cp_cost
+			}
+		}
+	}
+
 	evans_deakin_trait = { #at end for save compat
 		random = no
 		equipment_bonus = {
@@ -17116,7 +17587,7 @@ leader_traits = {
 	}
 
 	army_chief_army_high_command = { # Werner von Fritsch (Oberkommando des Heeres)
-		sprite = 5
+		sprite = 16
 		army_artillery_attack_factor = 0.15
 		army_artillery_defence_factor = 0.1
 		max_planning_factor = 0.1
@@ -17144,7 +17615,7 @@ leader_traits = {
 		command_power = @tier2_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_2
+			factor = @air_command_factor_2
 			modifier = {
 				factor = 0
 				command_power < @tier2_cp_cost
@@ -17162,7 +17633,7 @@ leader_traits = {
 		command_power = @tier2_cp_cost
 
 		ai_will_do = {
-			factor = @army_command_factor_2
+			factor = @air_command_factor_2
 			modifier = {
 				factor = 0
 				command_power < @tier2_cp_cost
@@ -17237,7 +17708,7 @@ leader_traits = {
 
 	#Jose Abed Santos Advisor
 	PHI_socialist_lawyer = {
-		sprite = 1
+		sprite = 13
 		random = no
 
 		communism_drift = 0.05
@@ -17271,7 +17742,7 @@ leader_traits = {
 	#Roxas Advisor
 	PHI_hacendado = {
 		random = no
-		sprite = 13 
+		sprite = 10
 
 		consumer_goods_factor = -0.10
 	}
@@ -17358,7 +17829,7 @@ leader_traits = {
 
 	#Josefa Llanes Escoda
 	PHI_filipino_nightingale = {
-		sprite = 1
+		sprite = 13
 		random = no
 
 		conscription_factor = 0.05
@@ -17404,7 +17875,7 @@ leader_traits = {
 	#Fertig
 	PHI_resistance_engineer = {
 		random = no
-		sprite = 13 
+		sprite = 9
 
 		production_speed_buildings_factor = 0.05
 		production_speed_bunker_factor = 0.10
@@ -17416,7 +17887,7 @@ leader_traits = {
 	#Lava
 	PHI_coconut_scientist = {
 		random = no
-		sprite = 13 
+		sprite = 6
 
 		army_fuel_consumption_factor = -0.05
 		air_fuel_consumption_factor = -0.05
@@ -17561,7 +18032,7 @@ leader_traits = {
 	CHI_generallissimo_sea = {
 		random = no
 		defensive_war_stability_factor = 0.4
-		max_surrender_limit_offset = 0.1 
+		max_surrender_limit_offset = 0.1
 		surrender_limit = 0.05
 	}
 
@@ -17744,6 +18215,16 @@ leader_traits = {
 		defensive_war_stability_factor = 0.1
 	}
 
+	MAL_governor_of_the_straits_settlements_trait  = {
+		random = no
+		sprite = 13
+		
+		political_power_factor = 0.05
+		stability_factor = -0.1
+		production_speed_buildings_factor = 0.05
+
+	}
+
 	bridgebuilder = {
 		sprite = 13
 		random = no
@@ -17865,6 +18346,18 @@ leader_traits = {
 
 	}
 
+	CHI_tsr_son_of_heaven_2 = {
+		random = no
+		sprite = 14
+
+		drift_defence_factor = 0.25
+		party_popularity_stability_factor = 0.1
+		justify_war_goal_time = -0.25
+		army_attack_factor = 0.05
+		army_defence_factor = 0.05
+
+	}
+
 	CHI_tsr_the_celestial_emperor = {
 		random = no
 		sprite = 14
@@ -17895,4 +18388,1449 @@ leader_traits = {
 		}
 	}
 
+	############Pfot - CZE - SLO - RUT
+	CZE_pro_soviet_diplomat = { 
+		random = no
+		sprite = 13
+
+		opinion_gain_monthly_factor = 0.3
+		foreign_subversive_activites = -0.3
+		resistance_activity = -0.15
+		drift_defence_factor = -0.15
+		communism_acceptance = 25 
+	}
+
+	CZE_2nd_prezident = {
+		random = no
+		sprite = 13
+
+		political_power_factor = 0.05
+	}
+
+	CZE_3rd_prezident = {
+		random = no
+		sprite = 13
+
+		party_popularity_stability_factor = 0.05
+		political_advisor_cost_factor = -0.05
+	}
+
+	CZE_diplomatic_workhorse = {
+		random = no
+		sprite = 13
+
+		improve_relations_maintain_cost_factor = -0.1
+		trade_opinion_factor = 0.1
+	}
+
+	CZE_exiled_president = { #Needs to be the same as 	CZE_edvard_benesh_eng_exile_ns
+		random = no
+		sprite = 13
+		
+		exile_manpower_factor = 0.25
+		legitimacy_gain_factor = 0.25
+		exiled_government_weekly_manpower = 25
+	}
+
+	de_facto_leader = {
+		random = no
+		sprite = 13
+
+		party_popularity_stability_factor = -0.05
+	}
+
+	CZE_disoriented_minister_of_foreign_affairs = {
+		random = no
+		sprite = 13
+
+		opinion_gain_monthly_factor = -0.10
+		trade_opinion_factor = -0.10
+	}
+
+	CZE_benes_lackey = {
+		random = no
+		sprite = 13
+
+		political_advisor_cost_factor = 0.10
+	}
+
+	CZE_slovakian_nationalist = {
+		random = no
+		sprite = 13
+
+		fascism_drift = 0.03
+		conscription_factor = 0.10
+		weekly_manpower = 100
+		fascism_acceptance = 25
+	}
+
+	CZE_minister_of_foreign_affairs = { #Beneš's Foreign Affairs Minister
+		random = no
+		sprite = 13
+
+		trade_opinion_factor = 0.25
+		political_advisor_cost_factor = 0.10
+		democratic_acceptance = 25
+		compliance_growth = 0.15
+	}
+
+	CZE_general_director_of_ckd = {
+		random = no
+		sprite = 13
+
+		#production_speed_infrastructure_factor = 0.15
+		tank_manufacturer_cost_factor = -0.15
+		production_speed_energy_infrastructure_factor = 0.15
+		production_speed_industrial_infrastructure_factor = 0.15
+	}
+
+	CZE_nationalistic_agitating_academic = {
+		random = no
+		sprite = 13
+		
+		resistance_activity = -0.03
+		non_core_manpower = 0.03
+		research_speed_factor = 0.03
+		neutrality_drift = 0.05
+		fascism_drift = 0.05
+	}
+
+	CZE_minister_of_public_works = {
+		sprite = 13
+		random = no
+
+		production_speed_buildings_factor = 0.10
+		truck_attrition_factor = -0.10
+	}
+
+	CZE_minister_of_industry_and_trade = {
+		sprite = 13
+		random = no
+
+		trade_opinion_factor = 0.15
+		production_speed_buildings_factor = 0.05
+		line_change_production_efficiency_factor = 0.10
+		min_export = -0.15
+	}
+
+	CZE_minister_of_defense = {
+		sprite = 13
+		random = no 
+
+		mobilization_laws_cost_factor = -0.10
+		production_speed_arms_factory_factor = 0.10
+		mobilization_speed = 0.10
+		supply_combat_penalties_on_core_factor = -0.10
+	}
+
+	CZE_minister_of_public_health = {
+		sprite = 13
+		random = no
+		
+		monthly_population = 0.25
+		party_popularity_stability_factor = 0.10
+		experience_loss_factor = -0.10
+	}
+
+	CZE_leader_of_the_sdp = {
+		sprite = 13
+		random = no
+
+		fascism_acceptance = 25
+		conscription_factor = 0.05
+		political_power_factor = 0.10
+		fascism_drift = 0.05
+	}
+
+	CZE_minister_of_finance = {
+		random = no
+		sprite = 10
+
+		consumer_goods_factor = -0.10
+		production_lack_of_resource_penalty_factor = -0.10
+		economy_cost_factor = -0.10
+	}
+
+	CZE_minister_of_posts_and_telegraphs = {
+		random = no
+		sprite = 13
+
+		#production_speed_infrastructure_factor = 0.05
+		coordination_bonus = 0.02
+		land_reinforce_rate = 0.02
+		#civilian_intel_to_others = -5
+		production_speed_industrial_infrastructure_factor = 0.10
+		production_speed_energy_infrastructure_factor = 0.10
+	}
+
+	CZE_minister_of_railways = {
+		sprite = 14
+
+		industry_free_repair_factor = 0.25
+		production_speed_rail_way_factor = 0.25
+		production_speed_supply_node_factor = 0.25
+	}
+
+	CZE_overly_pragmatic_diplomat = {
+		sprite = 13
+		random = no
+
+		#resistance_growth = 0.05
+		civilian_intel_to_others = 5
+		min_export = -0.10
+		faction_trade_opinion_factor = 0.1
+		improve_relations_maintain_cost_factor = -0.25
+		democratic_acceptance = 25
+		fascism_acceptance = 25
+	}
+
+	CZE_sokol_administrator = {
+		sprite = 1
+		random = no
+
+		training_time_factor = -0.10
+		conscription_factor = 0.10
+		mobilization_speed = 0.10
+	}
+
+	CZE_reluctant_prime_minister = {
+		sprite = 13
+		random = no
+
+		political_advisor_cost_factor = 0.10
+	}
+
+	CZE_spirit_of_zizka = {
+		sprite = 13
+		random = no
+
+		mobilization_speed = 0.25
+	}
+
+	CZE_prime_minister_of_carpathian_ukraine = {
+		sprite = 13
+		random = no
+
+		democratic_drift = 0.03
+		conscription = 0.003
+		war_support_factor = 0.05
+		political_power_factor = 0.05
+	}
+
+	CZE_leader_of_the_csl = {
+		sprite = 13
+		random = no
+
+		resistance_growth_on_our_occupied_states = 0.10
+		defensive_war_stability_factor = 0.10
+		political_power_factor = 0.10
+	}
+
+	CZE_prolific_aviator = {
+		sprite = 1
+		random = no
+
+		sp_tag_aircraft_speed_factor = 0.10
+		aircraft_manufacturer_cost_factor = -0.10
+		air_training_xp_gain_factor = 0.10
+	}
+
+	CZE_corporate_emperor = {
+		sprite = 10
+		random = no
+
+		#consumer_goods_factor = 0.02
+		party_popularity_stability_factor = 0.05
+		civilian_intel_to_others = 10
+		industrial_concern_cost_factor = -0.10
+		materiel_manufacturer_cost_factor = -0.10
+		production_speed_industrial_complex_factor = 0.10
+		#production_speed_infrastructure_factor = 0.10
+	}
+
+	CZE_corporatist_lackey = {
+		sprite = 10
+		random = no
+
+		political_power_factor = -0.03
+		industrial_capacity_factory = 0.03
+		#civilian_intel_to_others = 5
+		production_speed_arms_factory_factor = 0.10
+		#industrial_concern_cost_factor = -0.05
+		political_advisor_cost_factor = 0.10
+		#faction_trade_opinion_factor = 0.10
+	}
+
+	army_guerilla_organizer_1 = {
+		sprite = 9
+		random = no
+	
+		planning_speed = 0.02
+		dig_in_speed_factor = 0.02
+		supply_consumption_factor = -0.02
+		out_of_supply_factor = -0.02
+		resistance_growth_on_our_occupied_states = 0.05
+	}
+	
+	army_guerilla_organizer_2 = {
+		sprite = 9
+		random = no
+	
+		planning_speed = 0.04
+		dig_in_speed_factor = 0.04
+		supply_consumption_factor = -0.04
+		out_of_supply_factor = -0.04
+		resistance_growth_on_our_occupied_states = 0.10
+	}
+
+	army_guerilla_organizer_3 = {
+		sprite = 9
+		random = no
+	
+		planning_speed = 0.06
+		dig_in_speed_factor = 0.06
+		supply_consumption_factor = -0.06
+		out_of_supply_factor = -0.06
+		resistance_growth_on_our_occupied_states = 0.15
+	}
+
+	SLO_head_of_the_radical_wing = {
+		sprite = 13
+		random = no
+
+		fascism_drift = 0.05
+		conscription_factor = 0.05
+		resistance_growth = -0.05
+		non_core_manpower = 0.05
+	}
+
+	SLO_nationalist_catholic_priest = {
+		random = no
+		sprite = 13
+		weekly_manpower = 200
+		political_power_factor = 0.05
+	}
+
+	RUT_independence_minded_priest = { #For Augustin Voloshyn
+		sprite = 13
+		random = no
+
+		autonomy_gain_global_factor = 0.10
+		party_popularity_stability_factor = 0.10
+		defensive_war_stability_factor = 0.10
+	}
+
+	fellow_traveller = {
+		random = no
+		communism_drift = 0.05
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	socialist_firebrand = {
+		random = no
+		sprite = 13
+		communism_drift = 0.03
+		non_core_manpower = 0.03
+		resistance_activity = -0.05
+		resistance_growth = -0.05
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	union_women = {
+		random = no
+		sprite = 13
+
+		party_popularity_stability_factor = 0.10
+		production_lack_of_resource_penalty_factor = -0.10
+	}
+
+	undermined_support_base = {
+		random = no
+		democratic_drift = -0.05
+		stability_factor = -0.1
+	}
+
+	agrarian_old_guard = {
+		random = no
+		
+		monthly_population = 0.10
+		trade_laws_cost_factor = 0.10
+	}
+
+	space_lawyer = {
+		random = no
+		sprite = 2
+		
+		rocket_attack_factor = 0.15
+		political_power_factor = 0.15
+		production_speed_rocket_site_factor = 0.15
+	}
+
+	nationalist_catholic_priest = {
+		random = no
+		sprite = 13
+		weekly_manpower = 200
+		fascism_drift = 0.05
+		political_power_factor = 0.05
+	}
+
+	militant_priest = {
+		random = no
+		sprite = 13
+
+		conscription = 0.005
+		subversive_activites_upkeep = -0.25
+		mobilization_speed = 0.25
+		neutrality_drift = 0.05
+	}
+
+	militant_minister_2 = {	#marijn211: the original has swapped support for monarchist/fascist
+		random = no
+		sprite = 13
+		political_power_factor = 0.1
+		fascism_drift = 0.05
+		neutrality_drift = 0.1
+		fascism_acceptance = 40
+	}
+
+	austrian_exile = {
+		random = no
+		sprite = 13
+		targeted_modifier = {
+			tag = AUS
+			attack_bonus_against = 0.1
+			defense_bonus_against = 0.1
+		}
+	}
+
+	well_renowned_military_theorist = {
+		sprite = 14
+		random = no
+		land_doctrine_cost_factor = -0.15
+		operations_track_mastery_gain_factor = 0.15
+		experience_gain_army = 0.01
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	bold_intelligence_officer = {
+		random = no
+		sprite = 15
+		#new_operative_slot_bonus = 1
+		operative_slot = 1
+		intel_network_gain_factor = 0.15
+		commando_trait_chance_factor = 0.50
+		operation_boost_resistance_cost = -0.25
+		boost_resistance_factor = 0.25
+		operation_make_resistance_contacts_risk = -0.25
+		resistance_damage_to_garrison_on_our_occupied_states = 0.25
+		operation_make_resistance_contacts_cost = -0.25
+	}
+
+	bold_intelligence_officer_no_lar = {
+		random = no
+		sprite = 15
+		subversive_activites_upkeep = -0.30
+		army_intel_factor = 0.25
+		decryption_factor = 0.25
+		resistance_growth_on_our_occupied_states = 0.15
+		resistance_damage_to_garrison_on_our_occupied_states = 0.25
+	}
+
+	### TTBE traits
+
+	ROM_veteran_liberal_trait = {
+		random = no
+		sprite = 13
+		democratic_drift = 0.1
+		stability_factor = 0.05
+		political_power_gain = 0.15
+	}
+
+	ROM_liberal_capitalist = {
+		random = no
+		sprite = 10
+		production_speed_buildings_factor = 0.05	
+		production_lack_of_resource_penalty_factor = -0.1 
+	}	
+
+	ROM_legionary_commander_trait = {
+		random = no
+		sprite = 13
+		fascism_drift = 0.15
+		war_support_factor = 0.05
+		stability_factor = -0.05
+		political_power_factor = 0.1
+	}
+
+	ROM_womens_rights_advocate_trait = {
+		random = no
+		sprite = 13
+		stability_factor = 0.05
+		conscription_factor = 0.05
+		consumer_goods_factor = -0.05
+	}
+
+	ROM_hedonist_2 = {
+		random = no
+		stability_factor = -0.1
+	}
+
+	ROM_cultural_sociologist = {
+		random = no
+		sprite = 13
+		stability_factor = 0.15
+		compliance_gain = 0.02
+		political_power_factor = 0.05
+	}
+
+	ROM_aviation_technocrat = {
+		random = no
+		sprite = 10
+		production_speed_air_base_factor = 0.15
+		production_speed_dockyard_factor = 0.10
+		industrial_capacity_factory = 0.05
+	}
+
+	ROM_national_doctor = {
+		random = no
+		sprite = 13
+		party_popularity_stability_factor = 0.05
+		experience_loss_factor = -0.10
+		army_org_regain = 0.05
+		conscription_factor = 0.05
+	}
+
+	ROM_divided_regency_trait = {
+		random = no
+		political_power_gain = -0.20
+		stability_factor = -0.15
+	}
+
+	ROM_emergency_military_mandate = { #Massive boosts because he only sits 40 days in office
+		random = no
+		political_power_gain = 0.50
+		command_power_gain_mult = 0.50
+		drift_defence_factor = 0.50
+	}	
+
+	ROM_regency_queen_helen_mentor = {
+		random = no
+		war_support_factor = 0.05
+		stability_factor = 0.05
+		neutrality_drift = 0.1
+	}
+
+	ROM_regency_patriarch_mentor = {
+		random = no
+		political_power_gain = 0.1
+		war_support_factor = 0.1
+	}
+
+	ROM_regency_high_court_mentor = {
+		random = no
+		political_power_factor = 0.15
+		stability_factor = -0.05
+	}	
+	
+	ROM_regency_queen_helen = {
+		random = no
+		stability_factor = 0.15
+		war_support_factor = 0.1
+	}
+
+	ROM_regency_patriarch = {
+		random = no
+		stability_factor = 0.1
+		political_power_gain = 0.25
+	}
+
+	ROM_regency_high_court = {
+		random = no
+		political_power_factor = 0.25
+		stability_factor = -0.05
+	}	
+
+	ROM_financial_wizard = {
+		random = no
+		sprite = 10
+		consumer_goods_factor = -0.10
+		production_factory_max_efficiency_factor = 0.05
+		production_speed_industrial_complex_factor = 0.05
+	}
+
+	ROM_corporatist_economist = {
+		random = no
+		sprite = 13
+		consumer_goods_factor = -0.05
+		global_building_slots_factor = 0.2
+		fascism_drift = 0.02
+	}
+
+	ROM_cynical_pragmatist = {
+		random = no
+		sprite = 13
+		political_power_factor = 0.20
+		stability_factor = -0.10
+		drift_defence_factor = -0.10
+	}
+
+	ROM_orthodox_propagandist = {
+		random = no
+		sprite = 13
+		war_support_factor = 0.10
+		fascism_drift = 0.05
+		army_morale_factor = 0.05
+	}
+
+	ROM_communist_financier = {
+		random = no
+		sprite = 13
+		communism_drift = 0.05
+		industrial_capacity_factory = 0.10
+		trade_laws_cost_factor = -0.25
+	}
+
+	ROM_the_white_prince = {
+		random = no
+		sprite = 13
+		democratic_drift = 0.05
+		conscription = 0.003
+		opinion_gain_monthly_factor = 0.25
+		improve_relations_maintain_cost_factor = -0.50
+		custom_modifier_tooltip = ROM_discount_relations_mechanic_modifier_tt
+	}
+
+	ROM_queen_mother_trait = {
+		random = no
+		sprite = 13
+		stability_factor = 0.15
+		political_power_factor = -0.05
+		neutrality_drift = 0.02
+	}
+
+	ROM_party_governor = {
+		random = no
+		sprite = 13
+		fascism_drift = 0.03
+		resistance_damage_to_garrison = -0.15
+		compliance_gain = -0.03
+		non_core_manpower = 0.02
+	}
+
+	ROM_party_secretary = {
+		random = no
+		sprite = 13
+	
+		political_power_gain = -0.1		
+		fascism_drift = 0.05
+		opinion_gain_monthly_same_ideology_factor = 0.15
+		party_popularity_stability_factor = 0.25
+	}
+
+	ROM_communist_agitator_youth = {
+		random = no
+		sprite = 13
+		communism_drift = 0.05
+		political_power_factor = 0.05
+		conscription_factor = 0.02
+	}
+
+	ROM_opportunistic = {
+		sprite = 10
+		random = no
+
+		stability_factor = -0.05
+		drift_defence_factor = -0.25		
+		political_power_factor = 0.15
+	}
+
+	ROM_sphinx = {
+		sprite = 13
+		random = no
+
+		stability_factor = 0.1
+		democratic_drift = 0.15
+	}
+
+	ROM_legionary_diplomat = {
+		sprite = 13
+		random = no
+
+		justify_war_goal_time = -0.15
+		fascism_acceptance = 70
+		fascism_drift = 0.1
+	}
+
+	ROM_agitator = {
+		sprite = 13
+		random = no
+
+		stability_factor = -0.075
+		drift_defence_factor = -0.15
+		fascism_drift = 0.075	
+		weekly_manpower = 150 
+	}
+
+	ROM_proponent_of_peasantry = {
+		sprite = 13
+		random = no
+
+		stability_factor = 0.05
+		weekly_manpower = 50
+		political_power_gain = 0.25
+	}
+
+	ROM_camarilla_council_member_2 = {
+		sprite = 13
+		random = no
+
+		neutrality_drift = 0.05
+		political_power_factor = 0.05
+		trade_opinion_factor = 0.1
+		custom_modifier_tooltip = ROM_discount_relations_mechanic_modifier_tt
+	}
+
+	ROM_patriarch_of_romania_2 = {
+		sprite = 13
+		random = no
+
+		fascism_acceptance = 60
+		communism_acceptance = 30
+		political_power_factor = 0.05
+		stability_factor = 0.05
+		war_support_factor = 0.05
+
+	}
+
+	ROM_patriarch_of_romania_1 = {
+		sprite = 13
+		random = no
+
+		stability_factor = 0.1		
+		political_power_factor = 0.25 #He is like this because he dies, very small window of time where you unlock him
+	}
+
+	ROM_arms_industrialist = {
+		sprite = 10
+		random = no
+
+		production_speed_arms_factory_factor = 0.1
+		military_industrial_organization_funds_gain = 0.1
+		military_industrial_organization_research_bonus = 0.1
+	}
+
+	ROM_arms_industrialist_non_aat = {
+		sprite = 10
+		random = no
+
+		production_speed_arms_factory_factor = 0.1
+		tank_manufacturer_cost_factor = -0.2
+		materiel_manufacturer_cost_factor = -0.2
+		aircraft_manufacturer_cost_factor = -0.2
+		naval_manufacturer_cost_factor = -0.2
+	}
+
+	ROM_cultural_colossus = {
+		sprite = 13
+		random = no
+
+		stability_factor = 0.1
+		drift_defence_factor = 0.35
+		compliance_gain = 0.02
+	}
+
+	ROM_agrarian_economist = {
+		sprite = 10
+		random = no
+
+		consumer_goods_factor = -0.15
+		monthly_population = 0.1
+	}
+
+	ROM_regionalist_integrator = {
+		sprite = 13
+		random = no
+
+		compliance_gain = 0.05
+		resistance_growth = -0.15
+	}
+
+	ROM_dignified = {
+		sprite = 10
+		random = no
+
+		stability_factor = 0.15
+		drift_defence_factor = 0.3
+		justify_war_goal_time = 0.3
+	}
+
+	ROM_petrochemical_genius = {
+		sprite = 10
+		random = no
+
+		fuel_gain_factor = 0.15
+		fuel_gain_factor_from_states = 0.1
+		local_resources_factor = 0.1
+	}
+
+	ROM_incorruptible = {
+		random = no
+		sprite = 13
+
+		political_power_factor = 0.2
+	}
+
+	ROM_reformer_of_the_military = {
+		random = no
+		sprite = 13
+
+		theorist_cost_factor = -0.35
+		army_chief_cost_factor = -0.35
+		navy_chief_cost_factor = -0.35
+		air_chief_cost_factor = -0.35
+		high_command_cost_factor = -0.35
+	}
+
+	ROM_agrarian_revolutionary = {
+		random = no
+		sprite = 13
+
+		stability_factor = -0.05
+		communism_drift = 0.05
+		global_building_slots_factor = 0.1
+		consumer_goods_factor = -0.10
+	}
+
+	ROM_incompetent_prime_minister = {
+		random = no
+		sprite = 13
+
+		democratic_drift = -0.05
+		fascism_drift = 0.02
+		stability_factor = -0.1
+		political_power_factor = 0.1
+	}
+
+	ROM_pragmatic_diplomat = { 
+		random = no
+		sprite = 13
+
+		democratic_drift = 0.05
+		opinion_gain_monthly_factor = 0.3
+		#foreign_subversive_activites = -0.3
+		resistance_activity = -0.15
+		#communism_acceptance = 25
+		custom_modifier_tooltip = ROM_discount_relations_mechanic_modifier_tt
+	}
+
+	ROM_camarilla_council_member_1 = {
+		random = no
+		sprite = 13
+
+		neutrality_drift = 0.03
+		political_power_factor = -0.15
+		party_popularity_stability_factor = 0.1
+	}
+
+	gadget_obsessed = {
+		random = no
+
+		consumer_goods_factor = 0.01
+		agency_upgrade_time = -0.1
+		decryption_factor = 0.15
+		encryption_factor = 0.15
+	}
+
+	ROM_anti_stalinist_propagandist_lar = {	#slight upgrade of Ryutin's trait for Stefan Voitec
+		random = no
+		sprite = 13
+		subversive_activites_upkeep = -0.15
+		justify_war_goal_time = -0.2
+		boost_resistance_factor = 0.1
+		resistance_decay_on_our_occupied_states = -0.1
+		intel_from_operatives_factor = 0.1
+	}
+
+	ROM_anti_stalinist_propagandist = {	#slight upgrade of Ryutin's trait for Stefan Voitec
+		random = no
+		sprite = 13
+		subversive_activites_upkeep = -0.3
+		war_support_factor = 0.1
+		justify_war_goal_time = -0.2
+		resistance_decay_on_our_occupied_states = -0.1
+	}
+
+	ROM_stalinist_thug = {
+		random = no
+		sprite = 13
+		stability_factor = -0.1
+		army_morale_factor = 0.1	#intentional diff to below, doesnt have operative effects
+		foreign_subversive_activites = -0.3
+	}
+
+	ROM_stalinist_thug_LaR = {
+		random = no
+		sprite = 13
+		stability_factor = -0.1
+		army_morale_factor = 0.05
+		enemy_operative_intel_extraction_rate = 0.1
+		operative_slot = 1
+	}
+
+	ROM_propagandist = {
+		random = no
+		sprite = 13
+
+		party_popularity_stability_factor = 0.1
+		subjects_autonomy_gain = -0.05
+		boost_ideology_mission_factor = 0.1
+		weekly_casualties_war_support = 0.006
+		weekly_convoys_war_support = 0.004
+		weekly_bombing_war_support = 0.002
+	}
+
+	ROM_staunch_stalinist = {	#small upgrade over the original
+		random = no
+		sprite = 13
+		political_advisor_cost_factor = -0.25
+		industrial_capacity_factory = 0.1
+		drift_defence_factor = 0.15
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	ROM_the_marshal = {
+		random = no
+		sprite = 13
+		stability_factor = -0.03
+		conscription = 0.015
+		army_morale_factor = 0.05
+	}
+
+	ROM_prince_of_terror = {
+		random = no
+		sprite = 13
+		resistance_damage_to_garrison = -0.25
+		foreign_subversive_activites = -0.3
+		stability_factor = 0.05
+		custom_modifier_tooltip = generic_skip_one_line_tt
+		custom_modifier_tooltip = ROM_anti_iron_guard_proponent
+	}
+
+	ROM_nationalist_symbol = {
+		random = no
+		stability_factor = 0.05
+		war_support_factor = 0.05
+		political_power_factor = 0.1
+	}
+
+	ROM_industrial_magnate = {
+		sprite = 10
+		random = yes
+		production_speed_industrial_complex_factor = 0.15
+		production_speed_infrastructure_factor = 0.15
+		production_speed_rail_way_factor = 0.15
+		political_power_factor = -0.15
+
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 1.8
+				date < 1939.1.1
+			}
+		}
+	}	
+
+	turncoat_journalist_dem = {
+		random = no
+		sprite = 13
+		custom_modifier_tooltip = PHI_ruling_ideology_ideology_drift_tt
+		democratic_drift = 0.05
+		political_power_factor = 0.05
+		compliance_gain = 0.02
+	}
+	turncoat_journalist_neutrality = {
+		random = no
+		sprite = 13
+		custom_modifier_tooltip = PHI_ruling_ideology_ideology_drift_tt
+		neutrality_drift = 0.05
+		political_power_factor = 0.05
+		compliance_gain = 0.02
+	}
+	turncoat_journalist_com = {
+		random = no
+		sprite = 13
+		custom_modifier_tooltip = PHI_ruling_ideology_ideology_drift_tt
+		communism_drift = 0.05
+		political_power_factor = 0.05
+		compliance_gain = 0.02
+	}
+
+	ROM_socialist_doctor = {
+		random = no
+		research_speed_factor = 0.05
+		communism_drift = 0.02
+		stability_factor = 0.05
+		experience_loss_factor = -0.05
+	}
+
+	experienced_revolutionary = {
+		random = no
+		subversive_activites_upkeep = -0.5
+		max_command_power = 50
+
+		drift_defence_factor = 0.15
+		command_power_gain_mult = 0.15
+	}
+
+	council_theorist_1 = {
+		random = no
+		sprite = 14
+		land_doctrine_cost_factor = -0.1
+		air_doctrine_cost_factor = -0.05
+		naval_doctrine_cost_factor = -0.05
+
+		mass_assault_mastery_gain_factor = 0.1
+	}
+
+	council_theorist_2 = {
+		random = no
+		sprite = 14
+
+		land_doctrine_cost_factor = -0.15
+		air_doctrine_cost_factor = -0.1
+		naval_doctrine_cost_factor = -0.1
+
+		mass_assault_mastery_gain_factor = 0.15
+	}
+
+	council_organization_1 = {
+		random = no
+		sprite = 5
+
+		army_org_factor = 0.05
+		experience_gain_army = 0.15	#slightly worse than gain_low so bodnaras, top of his class, is better
+	}
+
+	council_organization_2 = {
+		random = no
+		sprite = 5
+
+		army_org_factor = 0.1
+		experience_gain_army = @chief_experience_gain_medium
+	}
+
+	council_recovery_1 = {
+		random = no
+		sprite = 5
+
+		army_morale_factor = 0.05
+	}
+
+	council_recovery_2 = {
+		random = no
+		sprite = 5
+
+		army_morale_factor = 0.1
+	}
+
+	well_connected_spymaster = {
+		random = no
+		sprite = 15
+
+		operative_slot = 1
+		agency_upgrade_time = -0.15	#gets upgraded
+		intelligence_agency_defense = 1
+		intel_network_gain_factor = 0.2
+	}
+
+	opportunistic_spymaster = {
+		random = no
+		sprite = 15
+
+		operative_slot = 1
+		agency_upgrade_time = -0.2
+		drift_defence_factor = -0.1
+		root_out_resistance_effectiveness_factor = 0.2
+	}
+
+	ROM_the_impaler = {
+		random = no
+	}
+
+	ROM_dismissed_advisor_trait = {
+		random = no
+	}
+
+	#end of TTBE traits
+
+	###
+
+	INS_trusted_leader = {
+		random = no
+		sprite = 14
+
+		democratic_drift = 0.01
+		political_power_gain = 0.25
+		stability_factor = 0.15
+		consumer_goods_factor = 0.1
+	}
+
+	INS_inefficient_government = {
+		random = no
+		sprite = 14
+
+		# the bad
+		political_power_gain = -0.2
+		economy_cost_factor = 0.25
+		mobilization_laws_cost_factor = 0.25
+
+		# the good
+		democratic_drift = 0.04
+		war_support_factor = 0.1
+		surrender_limit = 0.75
+	}
+
+	INS_federal_parliament = {
+		random = no
+		sprite = 14
+
+		# the bad
+		economy_cost_factor = 0.2
+		mobilization_laws_cost_factor = 0.2
+
+		# the good
+		democratic_drift = 0.04
+		war_support_factor = 0.1
+		surrender_limit = 0.75
+		subjects_autonomy_gain = -0.5
+	}
+
+	INS_staunch_imperialist = {
+		sprite = 13
+		random = no
+		autonomy_gain_ll_to_overlord = -0.3
+		autonomy_gain = -0.25
+		cic_to_overlord_factor = 0.15
+	}
+
+	INS_staunch_imperialist_upgraded = {
+		sprite = 13
+		random = no
+		autonomy_gain = -0.1
+		stability_factor = 0.05
+		political_power_factor = 0.2
+		drift_defence_factor = 0.3
+	}
+
+	RAJ_viceroy_of_india_trait = {
+		sprite = 13
+		random = no
+		
+		experience_gain_navy = 0.06 
+		autonomy_gain = 0.1 
+		cic_to_overlord_factor = -0.05 
+		mic_to_overlord_factor = -0.05 
+	}
+
+	AST_naval_engineer = {
+		sprite = 14
+		refit_speed = 0.10
+		repair_speed_factor = 0.10
+		experience_gain_navy = @chief_experience_gain_low
+
+		command_cap_increase = @tier1_cp_cap_increase
+		command_power = @tier1_cp_cost
+
+		ai_will_do = {
+			factor = @navy_chief_factor_1
+			modifier = {
+				factor = 0
+				command_power < @tier1_cp_cost
+			}
+		}
+	}
+
+	########################
+	#######Australia########
+	########################
+
+	### Industrial Traits
+
+	AST_denim_factory = {
+
+		random = no
+
+		stability_factor = 0.05
+		equipment_bonus = {
+			infantry_equipment = {
+				build_cost_ic = -0.05
+				instant = yes
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	AST_denim_factory_upgraded = {
+		random = no
+
+		stability_factor = 0.05
+		equipment_bonus = {
+			infantry_equipment = {
+				build_cost_ic = -0.05
+				instant = yes
+			}
+			support_equipment = {
+				build_cost_ic = -0.05
+				instant = yes
+			}
+		}
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	AST_the_big_australian = {
+
+		random = no
+
+		local_resources_factor = 0.10
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	AST_steelworks_and_shipyard = {
+
+		random = no
+
+		country_resource_steel = 10
+		industrial_capacity_dockyard = 0.05
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	AST_the_big_australian_upgraded = {
+
+		random = no
+
+		local_resources_factor = 0.20
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	AST_steelworks_and_shipyard_upgraded = {
+
+		random = no
+
+		country_resource_steel = 20
+		industrial_capacity_dockyard = 0.10
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	AST_mount_isa = {
+		random = no
+
+		production_lack_of_resource_penalty_factor = -0.20
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	AST_mount_isa_upgraded = {
+		random = no
+
+		production_lack_of_resource_penalty_factor = -0.25
+		local_resources_factor = 0.05
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	# Bali
+	INS_lord_of_the_nine_kingdoms = {
+		war_support_factor = 0.10
+		army_core_defence_factor = 0.05
+		stability_factor = -0.10
+		army_org_regain = 0.15
+		random = no
+	}
+ 
+	# Aceh
+	INS_sultan_in_the_hills = {
+		political_power_gain = 0.10
+		resistance_growth_on_our_occupied_states = 0.25
+		army_core_attack_factor = 0.10
+		army_core_defence_factor = 0.10
+		army_attack_factor = -0.10
+		random = no
+	}
+ 
+	# Pontianak
+	INS_sultan_of_the_kapuas_mouth = {
+		production_speed_industrial_complex_factor = 0.15
+		local_resources_factor = 0.10
+		political_power_gain = 0.05
+		trade_opinion_factor = 0.05
+		random = no
+	}
+ 
+	# Gowa
+	INS_heir_to_the_rooster_of_the_east = {
+		army_morale_factor = 0.20
+		war_support_factor = 0.10
+		random = no
+	}
+ 
+	# Ternate
+	INS_kolano_of_the_spice_sea = {
+		stability_factor = 0.10
+		subjects_autonomy_gain = -0.25
+		random = no
+	}
+ 
+	# Siak
+	INS_the_king_who_gave_his_crown = {
+		political_power_gain = 0.15
+		political_power_factor = 0.10
+		opinion_gain_monthly_factor = 0.20
+		stability_factor = -0.10
+		random = no
+	}
+ 
+	# Bali advisor
+	INS_paramount_of_bali = {
+		war_support_factor = 0.05
+		army_core_defence_factor = 0.05
+		army_org_regain = 0.10
+		random = no
+		sprite = 2
+		ai_will_do = { factor = 1 }
+	}
+ 
+	# Aceh advisor
+	INS_the_veranda_of_mecca = {
+		political_power_gain = 0.05
+		resistance_growth_on_our_occupied_states = 0.05
+		intel_network_gain_factor = 0.10
+		random = no
+		sprite = 15
+		ai_will_do = { factor = 1 }
+	}
+ 
+	# Pontianak advisor
+	INS_the_merchant_sultan_of_pontianak = {
+		production_speed_industrial_complex_factor = 0.10
+		production_factory_efficiency_gain_factor = 0.05
+		trade_opinion_factor = 0.05
+		random = no
+		sprite = 10
+		ai_will_do = { factor = 1 }
+	}
+ 
+	# Gowa advisor
+	INS_sombaya_of_gowa = {
+		non_core_manpower = 0.02
+		army_morale_factor = 0.05
+		random = no
+		sprite = 2
+		ai_will_do = { factor = 1 }
+	}
+ 
+	# Ternate advisor
+	INS_the_four_mountains_of_ternate = {
+		subjects_autonomy_gain = 0.10
+		stability_factor = 0.1
+		opinion_gain_monthly_same_ideology_factor = 0.25
+		random = no
+		sprite = 13
+		ai_will_do = { factor = 1 }
+	}
+ 
+	# Siak advisor
+	INS_the_sultan_schoolmaster_of_siak = {
+		research_speed_factor = 0.05
+		political_power_factor = 0.10
+		production_factory_efficiency_gain_factor = 0.05
+		random = no
+		sprite = 2
+		ai_will_do = { factor = 1 }
+	}
+
+	INS_the_indonesian_general = {
+		random = no
+	    political_power_gain = -0.25
+	    army_org_factor = 0.15
+	    army_core_defence_factor = 0.25
+	    stability_factor = 0.075
+	    war_support_factor = 0.1
+	}
+
+	INS_the_steady_hand = {
+		random = no
+	    stability_factor = 0.05
+	    political_power_gain = 0.10
+	    foreign_subversive_activites = -0.25
+	    army_morale_factor = 0.03
+	}
+
+	INS_longstanding_nationalist = {
+		random = no
+		production_speed_buildings_factor = 0.15
+		political_power_gain = 0.15
+		experience_gain_army = 0.03
+	}
+
+
+	bold_intelligence_officer_lesser = {
+		random = no
+		sprite = 15
+		operative_slot = 1
+		#commando_trait_chance_factor = 0.25
+		operation_boost_resistance_cost = -0.25
+		boost_resistance_factor = 0.25
+		operation_make_resistance_contacts_risk = -0.25
+		operation_make_resistance_contacts_cost = -0.25
+	}
+
+	bold_intelligence_officer_no_lar_lesser = {
+		random = no
+		sprite = 15
+		decryption_factor = 0.15
+		subversive_activites_upkeep = -0.15
+		resistance_growth_on_our_occupied_states = 0.15
+		resistance_damage_to_garrison_on_our_occupied_states = 0.25
+	}
+
+	steady_statesman = {
+	    stability_factor = 0.05
+	    war_support_factor = 0.05
+	    surrender_limit = 0.05
+	    democratic_drift = 0.05
+    }
 }

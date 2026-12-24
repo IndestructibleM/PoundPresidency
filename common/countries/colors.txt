@@ -368,6 +368,85 @@ ICE = {
 	color_ui = rgb { 100  125  175 }
 }
 
+UKR = {
+	color = rgb { 0  80  230 }
+	color_ui = rgb { 0  80  230 }	
+}
+
+AZR = {
+	color = rgb { 69  151  49 }
+	color_ui = rgb { 69  151  49 }
+}
+
+GEO = {
+	color = rgb { 255  150  150 }
+	color_ui = rgb { 255  204  204 }
+}
+
+ARM = {
+	color = rgb { 176  102  180 }
+	color_ui = rgb { 176  102  180 }
+}
+
+LAO = {
+	color = rgb { 176  102  136 }
+	color_ui = rgb { 176  102  136 }
+}
+
+INS = {
+	color = rgb { 252 57 50 }
+	color_ui = rgb { 252 57 50 }
+}
+
+ATJ = {
+	color = rgb { 191 120 105 }
+	color_ui = rgb { 191 120 105 }
+}
+
+BLI = {
+	color = rgb { 76 199 230 }
+	color_ui = rgb { 76 199 230 }
+}
+
+GOW = {
+	color = rgb { 177 232 67 }
+	color_ui = rgb { 177 232 67 }
+}
+
+SSI = {
+	color = rgb { 247 25 36 }
+	color_ui = rgb { 247 25 36 }
+}
+
+TNE = {
+	color = rgb { 54 153 70 }
+	color_ui = rgb { 54 153 70 }
+}
+
+POK = {
+	color = rgb { 252 57 50 }
+	color_ui = rgb { 252 57 50 }
+}
+
+VIN = {
+	color = rgb { 230  223  50 }
+	color_ui = rgb { 230  223  50 }
+}
+
+CAM = {
+	color = rgb { 100  71  150 }
+	color_ui = rgb { 100  71  150 }
+}
+
+MAL = {
+	color = rgb { 197  96  100 }
+	color_ui = rgb { 213  169  121 }
+}
+
+MNT = {
+	color = rgb { 77  90  105 }
+	color_ui = rgb { 77  90  105 }
+}
 
 
 D01 = {
@@ -461,6 +540,29 @@ D15 = {
 
 
 
+CPS = {
+	color = rgb { 46 92 184 }
+	color_ui = rgb { 25 51 102 }
+}
+
+BOU = {
+	color = rgb { 0 128 43 }
+	color_ui = rgb { 0 77 26 }
+}
+
+VAN = {
+	color = rgb { 179 0 59 }
+	color_ui = rgb { 128 0 42 }
+}
+
+RUT = {
+	color = rgb { 10 67 199 }
+	color_ui = rgb { 10 68 199 }	
+}
+GAL = {
+	color = rgb { 195 72 17 }
+	color_ui = rgb { 195 72 16 }	
+}
 
 
 

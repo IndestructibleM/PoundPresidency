@@ -1,0 +1,43 @@
+# The Pound Presidency - law icons used by common/ideas (_manpower.txt, assorted laws.txt)
+spriteTypes = {
+	spriteType = {
+		name = "GFX_idea_draft1"
+		texturefile = "gfx/interface/ideas/laws/draft1.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_draft2"
+		texturefile = "gfx/interface/ideas/laws/draft2.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_draft3"
+		texturefile = "gfx/interface/ideas/laws/draft3.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_draft4"
+		texturefile = "gfx/interface/ideas/laws/draft4.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_draft5"
+		texturefile = "gfx/interface/ideas/laws/draft5.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_draft6"
+		texturefile = "gfx/interface/ideas/laws/draft6.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_gift_economy"
+		texturefile = "gfx/interface/ideas/laws/gift_economy.dds"
+	}
+	spriteType = {
+		name = "GFX_idea_keynesianism"
+		texturefile = "gfx/interface/ideas/laws/keynesianism.png"
+	}
+	spriteType = {
+		name = "GFX_idea_laissez_faire"
+		texturefile = "gfx/interface/ideas/laws/laizzes_faire.png"
+	}
+	spriteType = {
+		name = "GFX_idea_traditional_economy"
+		texturefile = "gfx/interface/ideas/laws/traditional_economy.png"
+	}
+}

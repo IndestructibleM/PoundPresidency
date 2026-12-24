@@ -59,7 +59,6 @@ country_event = {
         has_war_with = JAP
         OR = {
         has_completed_focus = SND_warlord_against_empire
-        has_completed_focus = SND_march_on_korea
         }
 	}
     mean_time_to_happen = { days = 10 }

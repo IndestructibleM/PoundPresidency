@@ -22,8 +22,9 @@ set_variable = { RNG_state_shintoism_political_power_gain = 0 }
 
 oob = "SND_1936_sea" 
 
-set_stability = 0.7
+set_stability = 0.5
 set_war_support = 0.4
+
 # Starting tech
 set_technology = {
 	infantry_weapons = 1
@@ -36,6 +37,9 @@ IF = {
 	}
 	recruit_character = SND_han_fuju
 	recruit_character = CHI_sun_tongxuan
+	add_ideas = {
+		CHI_warlord_looting_idea
+	}
 }
 
 

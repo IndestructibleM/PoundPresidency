@@ -22,3 +22,10 @@ TPP_xp_to_mastery_cat = {
     priority = 5
     allowed = { always = yes }
 }
+
+Vanillaredux_decisions_cat = {
+    icon = GFX_decision_category_generic_political_actions
+    priority = 1
+    allowed = { always = yes }
+    visible = { is_ai = no }
+}

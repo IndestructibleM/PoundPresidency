@@ -452,4 +452,4 @@
 #		surface_detection = 60 # For airwing of 100 planes (Destroyer I: 20 surface detection)
 #		sub_detection = 15 # For airwing of 100 planes (Destroyer I: 5 sub detection )
 #	}
-#}
+#}

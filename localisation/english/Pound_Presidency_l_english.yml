@@ -4,7 +4,6 @@
  USA_defend_the_administration: "Defend the Administration"
  USA_win_liberal_republicans: "Win Over Liberal Republicans"
  USA_rally_new_deal_coalition: "Rally the New Deal Coalition"
- USA_wpa: "The Works Progress Administration"
  USA_fair_labor_standards_act: "The Fair Labor Standards Act"
  USA_social_security_act: "The Social Security Act"
  USA_wagner_act_enforcement: "Enforce the Wagner Act"
@@ -152,7 +151,6 @@
  USA_reimagine_world_order_desc: "All the World a Canvas"
  USA_stella_polaris: "Journey for the North Star"
  USA_stella_polaris_desc: "Journey for the North Star"
- USA_tropical_domain: "A Tropical Adventure"
  USA_tropical_domain: "A Tropical Adventure"
  USA_light_of_civilization: "The Light of Civilization"
  USA_light_of_civilization_desc: "The Light of Civilization"
@@ -461,15 +459,8 @@
 
 
  # Scott
- USA_revolt_of_engineers: "Revolt of the Engineers"
- USA_geothermal_evolution: "Geothermal Evolution"
- USA_dictatorship_of_logos: "Dictatorship of Logos"
  USA_win_the_troops: "Win Over the Troops"
- USA_energy_credit_system: "Energy Credit System"
  USA_sober_up_and_study: "Sober Up and Study!"
- USA_wonders_of_mankind: "Wonders of Mankind"
- USA_liberation_of_science: "Liberation of Science"
- USA_panama_to_pole: "From Panama to the North Pole"
  
  
  ### Ideas
@@ -680,14 +671,13 @@ totalitarianism: "Totalitarianism"
  religion5: "Theocratic State"
 
 ###### STATES ###
-STATE_1047:0 "Eastern Rhineland"
 
 cost_ArmyXP_100: "£army_experience  §Y100§!"
 cost_ArmyXP_100_blocked: "£army_experience  §R100§!"
 cost_ArmyXP_100_tooltip: "It costs £army_experience  §Y100§! to take the decision"
 cost_AirXP_100: "£air_experience  §Y100§!"
 cost_AirXP_100_blocked: "£air_experience  §R100§!"
-cost_AirXP_100_tooltip: "It costs £aai_experience  §Y100§! to take the decision"
+cost_AirXP_100_tooltip: "It costs £air_experience  §Y100§! to take the decision"
 cost_NavXP_100: "£navy_experience  §Y100§!"
 cost_NavXP_100_blocked: "£navy_experience  §R100§!"
 cost_NavXP_100_tooltip: "It costs £navy_experience  §Y100§! to take the decision"
@@ -695,7 +685,17 @@ Release_decisions_1: "Release [FROM.GetNameDef] as a Puppet"
 
 reactionary_marshal: "Reactionary Marshal"
 
+ USA_earl_browder: "Earl Browder" 
+ USA_william_foster: "William Foster"
+ USA_right_wing_civil_disobediance: "Right-Wing Civil Disobediance"
 
+ USA_red: "United States of America"
+ USA_red_DEF: "the United States of America"
+ USA_red_ADJ: "American"
+ 
+ USA_ussa: "United Socialist States of America"
+ USA_ussa_DEF: "the United Socialist States of America"
+ USA_ussa_ADJ: "American"
 
 ### ROOSEVELT LIVES
  Roosevelt_Lived: "§CRoosevelt Lived!§!"

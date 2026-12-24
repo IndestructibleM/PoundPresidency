@@ -1995,4 +1995,4 @@ equipments = {
 		
 		fuel_consumption = 14
 	}
-}
+}

@@ -1,0 +1,13 @@
+﻿l_english:
+ Vanillaredux_decisions_cat:0 "Debug Tools"
+ Vanillaredux_decisions_cat_desc:0 "Developer and testing decisions for The Pound Presidency."
+ debug_add_econ_modifier:0 "Debug: Enable Economy Modifier"
+ debug_add_econ_modifier_desc:0 "Adds the dynamic economy production modifier to every country."
+ debug_enable_release_decisions:0 "Debug: Enable Release Decisions"
+ debug_enable_release_decisions_desc:0 "Unlocks the release decisions category."
+ debug_enable_scripted_peace:0 "Debug: Enable Scripted Peace"
+ debug_enable_scripted_peace_desc:0 "Enables scripted peace deals."
+ release_decisions_cat:0 "Release Nations"
+ release_decisions_cat_desc:0 "Release nations from our territory."
+ TPP_art_of_war_mastery:0 "The Art of War"
+ econ_production_effect:0 "Economic Production"

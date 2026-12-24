@@ -27,7 +27,6 @@ ideas = {
 		USA_status_of_army2 = {
 			picture = generic_army_problems
 			name = USA_status_of_army
-			desc = USA_status_of_army_desc
 			allowed = {
 				always = no
 			}
@@ -50,7 +49,6 @@ ideas = {
 		USA_status_of_army3 = {
 			picture = generic_army_problems
 			name = USA_status_of_army
-			desc = USA_status_of_army_desc
 			allowed = {
 				always = no
 			}
@@ -128,7 +126,7 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-				political_power_cost = 0.45
+				political_power_cost = 0.25
 				consumer_goods_factor = 0.35
 				join_faction_tension = 0.20
 				local_resources_factor = -0.1
@@ -1046,7 +1044,7 @@ ideas = {
 			removal_cost = -1			
 
 			modifier = {
-				specialization_nuclear_speed_factor = 0.05
+				specialization_nuclear_speed_factor = 0.1
 			}
 		}
 
@@ -1204,9 +1202,10 @@ ideas = {
 			
 			rule = {
 				can_join_opposite_factions = no
+				can_create_factions = yes
 			}
 			modifier = {
-				army_core_defence_factor = 0.15
+				drift_defence_factor = 0.2
 				ai_badass_factor = 0.03 # cares for 3% of normal threat
 				ai_desired_divisions_factor = 0.5 
 			}
@@ -1400,9 +1399,29 @@ ideas = {
 				equipment_capture = 0.125
 				consumer_goods_factor = -0.25	
 				conscription_factor = 0.25
-			}			
+			}
 		}
-	
+
+		ABDA_maintain_strategic_flexibility_spirit = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = generic_sea_focused_navy
+
+			modifier = {
+				industrial_capacity_dockyard = 0.10
+				navy_max_range_factor = 0.10
+			}
+		}
+
 	}
 
 
@@ -1987,6 +2006,64 @@ ideas = {
 			
 			modifier = {
 			}
+		}
+
+		USA_baldwin_locomotive_works_manufacturer = {
+
+			name = "USA_baldwin_locomotive_works_organization"
+
+			picture = USA_blw
+
+			allowed = {
+				original_tag = USA
+			}
+
+			available = {
+			}
+
+			visible = {
+			}
+
+			research_bonus = {
+				train_tech = 0.15
+				support_tech = 0.07
+			}
+
+			equipment_bonus = {
+				train_equipment = {
+					build_cost_ic = -0.10
+					armor_value = 0.10
+					air_attack = 0.10
+					instant = yes
+				}
+			}
+
+			cost = 150
+
+			traits = { train_equipment_manufacturer }
+
+			ai_will_do = {
+				factor = 0
+			}
+		}
+
+		USA_sikorsky = {
+
+			name = "USA_sikorsky_organization"
+
+			picture = generic_helicopter_1
+
+			allowed = {
+				original_tag = USA
+				has_dlc = "Gotterdammerung"
+			}
+
+			research_bonus = {
+				support_tech = 0.05
+				air_equipment = 0.05
+			}
+
+			traits = { helicopter_equipment_manufacturer }
 		}
 	}
 	

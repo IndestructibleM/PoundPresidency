@@ -266,13 +266,13 @@ spriteTypes = {
 	###Australia
 
 	spriteType = {
-		name = "GFX_AST_Eric Campbell"
-		texturefile = "gfx/leaders/ENG/Portrait_Britain_Generic_land_5.dds"
+		name = "GFX_AST_Eric Campbell_small"
+		texturefile = "gfx/interface/ideas/idea_ENG_generic_land_5.dds"
 	}
 
 	spriteType = {
-		name = "GFX_AST_Eric Campbell_small"
-		texturefile = "gfx/interface/ideas/idea_ENG_generic_land_5.dds"
+		name = "GFX_AST_Eric Campbell"
+		texturefile = "gfx/leaders/ENG/Portrait_Britain_Generic_land_5.dds"
 	}
 
 	spriteType = {
@@ -665,12 +665,12 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = "GFX_RAJ_pattabhi_sitaramayya"
+		name = "GFX_RAJ_political_leader_generic_2"
 		texturefile = "gfx/leaders/RAJ/Portrait_The_Raj_Political_Leader_Generic_2.dds"
 	}
 
 	spriteType = {
-		name = "GFX_RAJ_pattabhi_sitaramayya_small"
+		name = "GFX_RAJ_political_leader_generic_2_small"
 		texturefile = "gfx/interface/ideas/idea_RAJ_political_leader_generic_2.dds"
 	}
 
@@ -872,6 +872,27 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_Portrait_romania_octavian_goga"
 		texturefile = "gfx/leaders/ROM/Portrait_Romania_Octavian_Goga.dds"
+	}
+
+	#TTBE
+	spriteType = {
+		name = "GFX_portrait_ROM_gheorghe_tatarescu"
+		texturefile = "gfx/leaders/ROM/portrait_ROM_gheorghe_tatarescu.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ROM_corneliu_codreanu"
+		texturefile = "gfx/leaders/ROM/portrait_ROM_corneliu_codreanu.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ROM_petre_barbureanu"
+		texturefile = "gfx/leaders/ROM/portrait_ROM_petre_barbureanu.dds"
+	}
+
+	spriteType = {
+		name = "GFX_portrait_ROM_vasile_atanasiu"
+		texturefile = "gfx/leaders/ROM/portrait_ROM_vasile_atanasiu.dds"
 	}
 
 
@@ -1575,6 +1596,26 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/idea_LIT_antanas_gustaitis.dds"
 	}
 
+	SpriteType = {
+		name = "GFX_portrait_LIT_antanas_snieskus"
+		texturefile = "gfx/leaders/LIT/portrait_LIT_antanas_snieskus.dds"
+	}	
+	
+	SpriteType = {
+		name = "GFX_portrait_LIT_augustinas_voldemaras"
+		texturefile = "gfx/leaders/LIT/portrait_LIT_augustinas_voldemaras.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_portrait_LIT_kazys_grinius"
+		texturefile = "gfx/leaders/LIT/portrait_LIT_kazys_grinius.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_portrait_LIT_karl_gero_von_urach"
+		texturefile = "gfx/leaders/LIT/portrait_LIT_karl_gero_von_urach.dds"
+	}
+
 	spriteType = {
 		name = "GFX_portrait_holland_hendrikus_colijn"
 		texturefile = "gfx/leaders/HOL/portrait_hol_hendrikus_colijn.dds"
@@ -1625,6 +1666,16 @@ spriteTypes = {
 		texturefile = "gfx/interface/ideas/idea_LAT_fricis_menders.dds"
 	}
 
+	SpriteType = {
+		name = "GFX_portrait_LAT_augusts_kirhensteins"
+		texturefile = "gfx/leaders/LAT/portrait_LAT_augusts_kirhensteins.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_portrait_LAT_gustavs_celmins"
+		texturefile = "gfx/leaders/LAT/portrait_LAT_gustavs_celmins.dds"
+	}
+
 	spriteType = {
 		name = "GFX_Portrait_estonia_konstantin_pats"
 		texturefile = "gfx/leaders/EST/portrait_est_konstantin_pats.dds"
@@ -1633,6 +1684,21 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_Portrait_estonia_konstantin_pats_small"
 		texturefile = "gfx/interface/ideas/idea_EST_konstantin_pats.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_portrait_EST_artur_sirk"
+		texturefile = "gfx/leaders/EST/portrait_EST_artur_sirk.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_portrait_EST_johannes_kabin"
+		texturefile = "gfx/leaders/EST/portrait_EST_johannes_kabin.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_portrait_EST_jaan_tonisson"
+		texturefile = "gfx/leaders/EST/portrait_EST_jaan_tonisson.dds"
 	}
 
 	spriteType = {
@@ -2115,8 +2181,8 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = "GFX_portrait_MEX_jose_gonzalo_escobar_small"
-		texturefile = "gfx/interface/ideas/idea_south_america_generic_land_1.dds"
+		name = GFX_portrait_MEX_jose_gonzalo_escobar_small
+		texturefile = "gfx/interface/ideas/idea_MEX_jose_gonzalo_escobar.dds"
 	}
 
 	spriteType = {
@@ -3217,6 +3283,11 @@ spriteTypes = {
 
 	spriteType = {
 		name = GFX_portrait_AUS_karl_eglseer_small
+		texturefile = "gfx/interface/ideas/idea_europe_generic_land_2.dds"
+	}
+
+	spriteType = {	#PfoT only - should never show up
+		name = GFX_portrait_AUS_alfred_klahr_small
 		texturefile = "gfx/interface/ideas/idea_europe_generic_land_2.dds"
 	}
 
@@ -5024,7 +5095,7 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = GFX_portrait_INS_sukarno
+		name = GFX_portrait_INS_sukarno_generic
 		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_5.dds"
 	}
 
@@ -5039,7 +5110,7 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = GFX_portrait_INS_sutan_sjahrir
+		name = GFX_portrait_INS_sutan_sjahrir_generic
 		texturefile = "gfx/leaders/Asia/Portrait_Asia_Generic_land_2.dds"
 	}
 
@@ -5739,8 +5810,8 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = GFX_portrait_MEX_jose_gonzalo_escobar_small
-		texturefile = "gfx/interface/ideas/idea_MEX_jose_gonzalo_escobar.dds"
+		name = "GFX_portrait_MEX_jose_gonzalo_escobar_small"
+		texturefile = "gfx/interface/ideas/idea_south_america_generic_land_1.dds"
 	}
 
 	spriteType = {
@@ -6049,7 +6120,7 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = GFX_portrait_Reza_Shah_Pahlavi
+		name = GFX_portrait_PER_reza_shah_pahlavi
 		texturefile = "gfx/leaders/PER/Portrait_Iran_Reza_Shah_Pahlavi.dds"
 	}
 
@@ -6394,7 +6465,7 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = GFX_portrait_Phraya_Phahon
+		name = GFX_portrait_Phraya_Phahon_old
 		texturefile = "gfx/leaders/SIA/Portrait_Siam_Phraya_Phahon.dds"
 	}
 
@@ -8243,11 +8314,6 @@ spriteTypes = {
 	}
 
 	spriteType = {
-		name = GFX_portrait_Ahmed_II
-		texturefile = gfx/leaders/TUN/portrait_Ahmed_II.dds
-	}
-
-	spriteType = {
 		name = GFX_portrait_Kost_Levytsky
 		texturefile = gfx/leaders/Europe/Portrait_Europe_Generic_2.dds
 	}
@@ -8870,13 +8936,13 @@ spriteTypes = {
 	}
 
 
- ######  ########    ###    
-##    ## ##         ## ##   
-##       ##        ##   ##  
- ######  ######   ##     ## 
-      ## ##       ######### 
-##    ## ##       ##     ## 
- ######  ######## ##     ## 
+##    ##  ######  ##    ##  ######  
+###   ## ##    ## ###   ## ##    ## 
+####  ## ##       ####  ## ##       
+## ## ## ##       ## ## ##  ######  
+##  #### ##       ##  ####       ## 
+##   ### ##    ## ##   ### ##    ## 
+##    ##  ######  ##    ##  ######  
 
 	## JAP ##
 	spriteType = {
@@ -9087,4 +9153,108 @@ spriteTypes = {
 
 
 
+ #######    #    #######  #####  
+    #      # #   #     # #     # 
+    #     #   #  #     # #       
+    #    #     # #     # #  #### 
+    #    ####### #     # #     # 
+    #    #     # #     # #     # 
+    #    #     # #######  #####  
+
+                                 
+	## INS ##
+
+	spriteType = {
+		name = "GFX_portrait_INS_amir_sjarifuddin"
+		texturefile = "gfx/leaders/INS/portrait_INS_amir_sjarifuddin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_ins_at_van_starkenborgh"
+		texturefile = "gfx/leaders/INS/portrait_ins_at_van_starkenborgh.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_INS_iskandar_sjah"
+		texturefile = "gfx/leaders/INS/portrait_INS_iskandar_sjah.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_INS_mohammad_hatta"
+		texturefile = "gfx/leaders/INS/portrait_INS_mohammad_hatta.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_INS_sukarno"
+		texturefile = "gfx/leaders/INS/portrait_INS_sukarno.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_INS_tan_malaka"
+		texturefile = "gfx/leaders/INS/portrait_INS_tan_malaka.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_AST_john_collins"
+		texturefile = "gfx/leaders/AST/portrait_AST_john_collins.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_INS_bonifacius_jonge"
+		texturefile = "gfx/leaders/INS/portrait_INS_bonifacius_jonge.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_INS_kartosoewirjo"
+		texturefile = "gfx/leaders/INS/portrait_INS_kartosoewirjo.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_INS_dewa_geg"
+		texturefile = "gfx/leaders/INS/portrait_INS_dewa_geg.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_INS_alauddin_syah"
+		texturefile = "gfx/leaders/INS/portrait_INS_alauddin_syah.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_INS_syarif_muhammad_alkadrie"
+		texturefile = "gfx/leaders/INS/portrait_INS_syarif_muhammad_alkadrie.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_INS_sultan_muhibuddin"
+		texturefile = "gfx/leaders/INS/portrait_INS_sultan_muhibuddin.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_INS_syarif_kasim"
+		texturefile = "gfx/leaders/INS/portrait_INS_syarif_kasim.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_INS_starkenborgh_stachouwer"
+		texturefile = "gfx/leaders/INS/portrait_INS_starkenborgh_stachouwer.dds"
+	}
+	spriteType = {
+		name = "GFX_portrait_INS_sutan_sjahrir"
+		texturefile = "gfx/leaders/INS/portrait_INS_sutan_sjahrir.dds"
+	}
+
+
+	## SIA ##
+	spriteType = {
+		name = "GFX_portrait_SIA_phraya_phahon"
+		texturefile = "gfx/leaders/SIA/portrait_SIA_phraya_phahon.dds"
+	}
+
+	### The Pound Presidency additions
+	spriteType = {
+		name = "GFX_RAJ_pattabhi_sitaramayya"
+		texturefile = "gfx/leaders/RAJ/Portrait_The_Raj_Political_Leader_Generic_2.dds"
+	}
+	spriteType = {
+		name = "GFX_RAJ_pattabhi_sitaramayya_small"
+		texturefile = "gfx/interface/ideas/idea_RAJ_political_leader_generic_2.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_Reza_Shah_Pahlavi
+		texturefile = "gfx/leaders/PER/Portrait_Iran_Reza_Shah_Pahlavi.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_Phraya_Phahon
+		texturefile = "gfx/leaders/SIA/Portrait_Siam_Phraya_Phahon.dds"
+	}
+	spriteType = {
+		name = GFX_portrait_Ahmed_II
+		texturefile = gfx/leaders/TUN/portrait_Ahmed_II.dds
+	}
 }

@@ -46,7 +46,7 @@ ideas = {
 		
 		SND_zhang_zongchang_is_high = {
 			name = "Zongchang is High Again"
-			picture = GFX_idea_SND_illicit_trade
+			picture = SND_zhang_zongchang_is_high
 			allowed = { tag = SND }
 			modifier = {
 				stability_factor = -0.5
@@ -126,7 +126,7 @@ ideas = {
 			picture = GFX_idea_SND_all_under_heaven
 			allowed = { tag = SND }
 			modifier = {
-				expected_consumer_goods_value = -0.05
+				consumer_goods_expected_value = -0.05
 				political_power_cost = -0.10
 				power_balance_weekly = 0.005
 				command_power_gain_mult = 0.15

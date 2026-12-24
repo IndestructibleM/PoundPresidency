@@ -105,7 +105,7 @@ characters={
 			traits  = {
 				all_american_marxist
 			}
-			do_effect  = {
+			on_add  = {
 				add_popularity = { ideology = communism popularity = 0.05 }
 			}
 			ai_will_do  = {
@@ -121,7 +121,7 @@ characters={
 			}
 		}
 		country_leader={
-			ideology=democratic_socialism
+			ideology=marxism
 			expire="1965.1.1.1"
 			id=-1
 		}
@@ -1273,26 +1273,32 @@ characters={
 			cost = 100.000
 			# TODO [AB] add support for equipment bonuses
 			on_add = {
-				equipment_bonus = {
-					fighter_equipment = {
-						instant = yes
-						fuel_consumption = -0.100
-					}
-					heavy_fighter_equipment = {
-						instant = yes
-						fuel_consumption = -0.100
+				add_equipment_bonus = {
+					name = USA_charles_lindbergh
+					bonus = {
+						fighter_equipment = {
+							instant = yes
+							fuel_consumption = -0.100
+						}
+						heavy_fighter_equipment = {
+							instant = yes
+							fuel_consumption = -0.100
+						}
 					}
 				}
 			}
 			on_remove = {
-				equipment_bonus = {
-					fighter_equipment = {
-						instant = yes
-						fuel_consumption = 0.100
-					}
-					heavy_fighter_equipment = {
-						instant = yes
-						fuel_consumption = 0.100
+				add_equipment_bonus = {
+					name = USA_charles_lindbergh
+					bonus = {
+						fighter_equipment = {
+							instant = yes
+							fuel_consumption = 0.100
+						}
+						heavy_fighter_equipment = {
+							instant = yes
+							fuel_consumption = 0.100
+						}
 					}
 				}
 			}

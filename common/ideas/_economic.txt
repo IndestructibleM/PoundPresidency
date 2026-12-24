@@ -27,7 +27,6 @@ ideas = {
 				fuel_gain_factor = -0.6
 				agency_upgrade_time = 1.0
 				factory_energy_consumption = -0.3
-				political_power_gain = 0.1
 			}
 
 			allowed_to_remove = {
@@ -75,7 +74,6 @@ ideas = {
 				fuel_gain_factor = -0.5
 				agency_upgrade_time = 0.8
 				factory_energy_consumption = -0.3
-				political_power_gain = 0.1
 			}
 			allowed_to_remove = {
 				IF = {
@@ -116,12 +114,32 @@ ideas = {
 				max_fuel_factor = -0.25
 				fuel_gain_factor = -0.4
 				factory_energy_consumption = -0.3
-				political_power_gain = 0.1
 			}
 
 			default = yes
 
 			cancel_if_invalid = no
+
+			on_add = {
+				if = {
+					limit = {
+						has_dlc = "Thunder at Our Gates"
+						original_tag = SIA
+					}
+					if = {
+						limit = { check_variable = { SIA_current_economy_law > 0 } }
+						SIA_increase_civilian_approval = yes
+						SIA_decrease_military_approval = yes
+
+					}
+					else = {
+						SIA_increase_military_approval = yes
+						SIA_decrease_civilian_approval = yes
+					}
+
+					set_variable = { SIA_current_economy_law = 0 }
+				}
+			}
 		}
 
 		low_economic_mobilisation = {
@@ -205,6 +223,21 @@ ideas = {
 						}
 					}
 				}
+				if = {
+					limit = {
+						original_tag = CZE
+						has_dlc = "Peace For Our Time"
+					}
+					custom_trigger_tooltip = {
+						tooltip = CZE_bop_no_industrialists_tt
+						NOT = {
+							OR = {
+								has_idea = CZE_industrialists_veto
+								has_idea = CZE_industrialists_veto_2
+							}
+						}
+					}
+				}
 			}
 			on_add = {
 				if = {
@@ -214,6 +247,24 @@ ideas = {
 						has_defensive_war = no
 					}
 					USA_congress_large_opposition = yes
+				}
+
+				if = {
+					limit = {
+						has_dlc = "Thunder at Our Gates"
+						original_tag = SIA
+					}
+					if = {
+						limit = { check_variable = { SIA_current_economy_law > 1 } }
+						SIA_decrease_military_approval = yes
+						SIA_increase_civilian_approval = yes
+					}
+					else = {
+						SIA_increase_military_approval = yes
+						SIA_decrease_civilian_approval = yes
+					}
+
+					set_variable = { SIA_current_economy_law = 1 }
 				}
 			}
 
@@ -226,8 +277,6 @@ ideas = {
 				production_speed_arms_factory_factor = -0.1
 				fuel_gain_factor = -0.25
 				factory_energy_consumption = -0.15
-				unit_medal_effectiveness = -0.60
-				political_power_cost = 0.1
 			}
 
 			cancel_if_invalid = no
@@ -325,6 +374,21 @@ ideas = {
 						}
 					}
 				}
+				if = {
+					limit = {
+						original_tag = CZE
+						has_dlc = "Peace For Our Time"
+					}
+					custom_trigger_tooltip = {
+						tooltip = CZE_bop_no_industrialists_tt
+						NOT = {
+							OR = {
+								has_idea = CZE_industrialists_veto
+								has_idea = CZE_industrialists_veto_2
+							}
+						}
+					}
+				}
 			}
 
 			cost = 150
@@ -349,6 +413,24 @@ ideas = {
 						has_defensive_war = no
 					}
 					USA_congress_large_opposition = yes
+				}
+
+				if = {
+					limit = {
+						has_dlc = "Thunder at Our Gates"
+						original_tag = SIA
+					}
+					if = {
+						limit = { check_variable = { SIA_current_economy_law > 2 } }
+						SIA_decrease_military_approval = yes
+						SIA_increase_civilian_approval = yes
+					}
+					else = {
+						SIA_increase_military_approval = yes
+						SIA_decrease_civilian_approval = yes
+					}
+
+					set_variable = { SIA_current_economy_law = 2 }
 				}
 			}
 			ai_will_do = {
@@ -516,6 +598,21 @@ ideas = {
 						}
 					}
 				}
+				if = {
+					limit = {
+						original_tag = CZE
+						has_dlc = "Peace For Our Time"
+					}
+					custom_trigger_tooltip = {
+						tooltip = CZE_bop_no_industrialists_tt
+						NOT = {
+							OR = {
+								has_idea = CZE_industrialists_veto
+								has_idea = CZE_industrialists_veto_2
+							}
+						}
+					}
+				}
 			}
 
 			cost = 150
@@ -527,7 +624,6 @@ ideas = {
 				conversion_cost_civ_to_mil_factor= -0.2
 				conversion_cost_mil_to_civ_factor = -0.2
 				factory_energy_consumption = 0.25
-				political_power_cost = 0.20
 			}
 
 			cancel_if_invalid = no
@@ -539,6 +635,24 @@ ideas = {
 						has_defensive_war = no
 					}
 					USA_congress_large_opposition = yes
+				}
+
+				if = {
+					limit = {
+						has_dlc = "Thunder at Our Gates"
+						original_tag = SIA
+					}
+					if = {
+						limit = { check_variable = { SIA_current_economy_law > 3 } }
+						SIA_decrease_military_approval = yes
+						SIA_increase_civilian_approval = yes
+					}
+					else = {
+						SIA_increase_military_approval = yes
+						SIA_decrease_civilian_approval = yes
+					}
+
+					set_variable = { SIA_current_economy_law = 3 }
 				}
 			}
 			ai_will_do = {
@@ -701,6 +815,21 @@ ideas = {
 						}
 					}
 				}
+				if = {
+					limit = {
+						original_tag = CZE
+						has_dlc = "Peace For Our Time"
+					}
+					custom_trigger_tooltip = {
+						tooltip = CZE_bop_no_industrialists_tt
+						NOT = {
+							OR = {
+								has_idea = CZE_industrialists_veto
+								has_idea = CZE_industrialists_veto_2
+							}
+						}
+					}
+				}
 			}
 			on_add = {
 				if = {
@@ -710,6 +839,24 @@ ideas = {
 						has_defensive_war = no
 					}
 					USA_congress_large_opposition = yes
+				}
+
+				if = {
+					limit = {
+						has_dlc = "Thunder at Our Gates"
+						original_tag = SIA
+					}
+					if = {
+						limit = { check_variable = { SIA_current_economy_law > 4 } }
+						SIA_decrease_military_approval = yes
+						SIA_increase_civilian_approval = yes
+					}
+					else = {
+						SIA_increase_military_approval = yes
+						SIA_decrease_civilian_approval = yes
+					}
+
+					set_variable = { SIA_current_economy_law = 4 }
 				}
 			}
 			ai_will_do = {
@@ -773,7 +920,6 @@ ideas = {
 				conversion_cost_civ_to_mil_factor= -0.3
 				conversion_cost_mil_to_civ_factor = -0.3
 				factory_energy_consumption = 0.5
-				political_power_cost = 0.25
 			}
 
 			cancel_if_invalid = no
@@ -1130,6 +1276,13 @@ ideas = {
 			ai_will_do = {
    				factor = 1
 
+				modifier = {
+					original_tag = JAP
+					has_idea = export_focus
+					has_active_mission = JAP_government_faction_demands_trade_law_change
+					factor = 10
+				}
+
    				modifier = {
 					factor = 300
 
@@ -1158,6 +1311,28 @@ ideas = {
 					factor = 600
 					tag = ROM
 					is_in_faction_with = GER
+				}
+   			}
+
+   			on_add = {
+				if = {
+					limit = {
+						has_dlc = "Thunder at Our Gates"
+						original_tag = SIA
+					}
+					if = {
+						limit = { check_variable = { SIA_current_trade_law > 0 } }
+
+
+						SIA_increase_civilian_approval = yes
+						SIA_decrease_military_approval = yes
+					}
+					else = {
+						SIA_increase_military_approval = yes
+						SIA_decrease_civilian_approval = yes
+					}
+
+					set_variable = { SIA_current_trade_law = 0 }
 				}
    			}
 		}
@@ -1220,6 +1395,13 @@ ideas = {
    				factor = 1
 
 				modifier = {
+					original_tag = JAP
+					has_idea = limited_exports
+					has_active_mission = JAP_government_faction_demands_trade_law_change
+					factor = 10
+				}
+
+				modifier = {
 					factor = 0
 
 					is_major = no
@@ -1238,6 +1420,28 @@ ideas = {
 				modifier = {
 					factor = 1000
 					has_idea = uncontrolled_exports #Poland should try and escape this as soon as they can
+				}
+   			}
+
+   			on_add = {
+				if = {
+					limit = {
+						has_dlc = "Thunder at Our Gates"
+						original_tag = SIA
+					}
+					if = {
+						limit = { check_variable = { SIA_current_trade_law > 1 } }
+
+
+						SIA_increase_civilian_approval = yes
+						SIA_decrease_military_approval = yes
+					}
+					else = {
+						SIA_increase_military_approval = yes
+						SIA_decrease_civilian_approval = yes
+					}
+
+					set_variable = { SIA_current_trade_law = 1 }
 				}
    			}
 		}
@@ -1389,6 +1593,13 @@ ideas = {
 			ai_will_do = {
    				factor = 1
 
+				modifier = {
+					original_tag = JAP
+					has_idea = closed_economy
+					has_active_mission = JAP_government_faction_demands_trade_law_change
+					factor = 10
+				}
+
    				modifier = {
 					add = -1
 
@@ -1412,6 +1623,17 @@ ideas = {
 					is_major = yes
 				}
 				modifier = {
+					factor = 1000
+					original_tag = SOV
+					has_war = no
+					NOT = { has_idea = closed_economy }
+					OR = {
+						NOT = { country_exists = FRA }
+						FRA = { has_capitulated = yes }
+						FRA = { is_subject = yes }
+					}
+				}
+				modifier = {
 					add = 1500
 
 					# revert from closed_economy if we have large allies
@@ -1425,6 +1647,28 @@ ideas = {
 						has_idea = autarkic_economy
 						has_idea = autarkic_economy_improved
 					}
+				}
+   			}
+
+   			on_add = {
+				if = {
+					limit = {
+						has_dlc = "Thunder at Our Gates"
+						original_tag = SIA
+					}
+					if = {
+						limit = { check_variable = { SIA_current_trade_law > 2 } }
+
+
+						SIA_decrease_military_approval = yes
+						SIA_increase_civilian_approval = yes
+					}
+					else = {
+						SIA_increase_military_approval = yes
+						SIA_decrease_civilian_approval = yes
+					}
+
+					set_variable = { SIA_current_trade_law = 2 }
 				}
    			}
 		}
@@ -1547,6 +1791,28 @@ ideas = {
 						has_idea = autarkic_economy
 						has_idea = autarkic_economy_improved
 					}
+				}
+   			}
+
+   			on_add = {
+				if = {
+					limit = {
+						has_dlc = "Thunder at Our Gates"
+						original_tag = SIA
+					}
+					if = {
+						limit = { check_variable = { SIA_current_trade_law > 3 } }
+
+
+						SIA_decrease_military_approval = yes
+						SIA_increase_civilian_approval = yes
+					}
+					else = {
+						SIA_increase_military_approval = yes
+						SIA_decrease_civilian_approval = yes
+					}
+
+					set_variable = { SIA_current_trade_law = 3 }
 				}
    			}
 		}

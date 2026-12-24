@@ -253,10 +253,7 @@ ideologies = {
 			utopian_socialism = {
 				can_be_randomly_selected = no
 			}
-
-			democratic_socialism = {}
-			reformist_marxism = {}
-
+			
 		}
 
 		dynamic_faction_names = {

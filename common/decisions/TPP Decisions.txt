@@ -316,7 +316,6 @@ Vanillaredux_decisions_cat = {
 	debug_add_econ_modifier = {
 		allowed = { 
 			always = yes
-			is_ai = no
 		}
 		ai_will_do = {
 			base = 120
@@ -336,7 +335,6 @@ Vanillaredux_decisions_cat = {
 	debug_enable_release_decisions = {
 		allowed = { 
 			always = yes
-			is_ai = no
 		}
 		ai_will_do = {
 			base = 120
@@ -351,7 +349,6 @@ Vanillaredux_decisions_cat = {
 	debug_enable_scripted_peace = {
 		allowed = { 
 			always = yes
-			is_ai = no
 		}
 		ai_will_do = {
 			base = 120

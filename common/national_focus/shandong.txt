@@ -39,7 +39,7 @@ focus_tree = {
 		continue_if_invalid = no
 		available_if_capitulated = no
 		completion_reward = {
-			promote_character = SND_zhang_zongchang
+			promote_character = SND_Zhang_Zongchang
 			set_party_name = {
     			ideology = neutrality
     			long_name = zhang_clique
@@ -125,8 +125,8 @@ focus_tree = {
 			add_ideas = warlordism
 			army_experience = 35
 			add_trait = {
-				character = SND_zhang_zongchang
-				ideology = despotism
+				character = SND_Zhang_Zongchang
+				ideology = neutrality
 				trait = general_86
 			}
 		}
@@ -274,6 +274,7 @@ focus_tree = {
             amount = 15
         	}
 			add_equipment_bonus = {
+				name = SND_railway_takeover
            		bonus = {
                 train_equipment = {
 			        build_cost_ic  = -0.15
@@ -478,8 +479,8 @@ focus_tree = {
 			upgrade_economy_law = yes
 			add_ideas = free_trade
 			add_trait = {
-				character = SND_zhang_zongchang
-				ideology = despotism
+				character = SND_Zhang_Zongchang
+				ideology = neutrality
 				trait = three_dont_knows
 			}
 		}
@@ -871,6 +872,7 @@ focus_tree = {
 		completion_reward = {
 			add_offsite_building = { type = arms_factory level = 2 }
             add_equipment_bonus = {
+            	name = SND_war_workshops
                 bonus = {
                 infantry_equipment = {
                     build_cost_ic = -0.1
@@ -1077,7 +1079,6 @@ focus_tree = {
 				days = 90
 				folder = land
 				track = combat_support
-				index = 1
 			}	
 		}
 	}
@@ -1108,6 +1109,7 @@ focus_tree = {
 				add_idea = SND_lord_of_war2
 			}
 			add_equipment_bonus = {
+				name = SND_professional_bandit_brigades
 				bonus = {
   				support_equipment = {
     				reliability = 0.05
@@ -1181,7 +1183,7 @@ focus_tree = {
 				remove_idea = SND_lord_of_war2
 				add_idea = SND_lord_of_war3
 			}
-			SND_zhang_zongchang = {
+			SND_Zhang_Zongchang = {
 				add_planning = 2
 			}
 		}
@@ -1219,6 +1221,7 @@ focus_tree = {
             category = cat_armored_cars
       		}
 			add_equipment_bonus = {
+				name = SND_on_steel_wheels
 				bonus = {
                 armored_car_equipment = {
 			        build_cost_ic  = -0.15
@@ -1334,7 +1337,7 @@ focus_tree = {
             type = infantry_equipment
             amount = 5000
         	}
-			SND_zhang_zongchang = {
+			SND_Zhang_Zongchang = {
 				add_temporary_buff_to_units = {
 					combat_offense = 0.3
 					combat_breakthrough = 0.25
@@ -1380,32 +1383,7 @@ focus_tree = {
 		}
 	}
 	
-	focus = {
-		id = SND_warlord_against_empire
-		icon = GFX_focus_generic_limited_social_mobilization
-		x = -1
-		y = 1
-		prerequisite = {
-            focus = SND_march_down_yellow_river 
-        }
-        relative_position_id = SND_march_down_yellow_river
-		mutually_exclusive = { }
-		cost = 5
-		ai_will_do = {
-			factor = 5
-		}
-		available = {
-			
-		}
-		
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		completion_reward = {
-			add_ideas = SND_against_an_empire
-			add_war_support = 0.1
-		}
-	}
+
 
 	focus = {
 		id = SND_ghosts_of_zoulin
@@ -1477,6 +1455,7 @@ focus_tree = {
             amount = 500
         	}
 			add_equipment_bonus = {
+				name = SND_shells_against_rising_sun
                 bonus = {
                 artillery_equipment = {
                     soft_attack = 0.08
@@ -1620,6 +1599,33 @@ focus_tree = {
 				every_owned_state = { add_claim_by = SND }
 			}
 			add_command_power = 30
+		}
+	}
+
+	focus = {
+		id = SND_warlord_against_empire
+		icon = GFX_focus_generic_limited_social_mobilization
+		x = -1
+		y = 1
+		prerequisite = {
+            focus = SND_march_down_yellow_river 
+        }
+        relative_position_id = SND_march_down_yellow_river
+		mutually_exclusive = { }
+		cost = 5
+		ai_will_do = {
+			factor = 5
+		}
+		available = {
+			
+		}
+		
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		completion_reward = {
+			add_ideas = SND_against_an_empire
+			add_war_support = 0.1
 		}
 	}
 
@@ -1812,9 +1818,6 @@ focus_tree = {
 		x = -1
 		y = 3
 		relative_position_id = SND_march_down_yellow_river
-		mutually_exclusive = {
-			focus = SND_march_on_korea
-		}
 		cost = 5
 		ai_will_do = {
 			factor = 1
@@ -1886,6 +1889,7 @@ focus_tree = {
 		available_if_capitulated = no
 		completion_reward = {
 			add_equipment_bonus = {
+				name = SND_mandate_of_the_gun
                 bonus = {
                 infantry_equipment = {
                     soft_attack = 0.1
@@ -1926,8 +1930,8 @@ focus_tree = {
 				can_declare_war_without_wargoal_when_in_war = yes
 			}
 			add_trait = {
-				character = SND_zhang_zongchang
-				ideology = despotism
+				character = SND_Zhang_Zongchang
+				ideology = neutrality
 				trait = justice_and_might
 			}
 			set_major = yes
@@ -2020,7 +2024,8 @@ focus_tree = {
 				remove_idea = CHI_warlord_state_idea
 				add_idea = SND_all_under_heaven
 			}
-			every_claimed_state = {
+			every_state = {
+				limit = { is_claimed_by = ROOT }
 				add_core_of = ROOT
 			}
 			add_power_balance_value = {
@@ -2174,7 +2179,7 @@ focus_tree = {
 			add_state_claim = 787
 			add_state_claim = 441
 			set_country_leader_portrait = {
-				ideology = despotism
+				ideology = neutrality
 				portrait = GFX_Portrait_Zhongchang_drip
 			}
 		}

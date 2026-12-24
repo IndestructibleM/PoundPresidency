@@ -239,7 +239,11 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
-			country_event = vr_usa.16
+			country_event = vr_usa.8
+			add_timed_idea = {
+				idea = USA_right_wing_civil_disobediance
+				days = 600
+			}
 		}
 	}
 	
@@ -263,7 +267,6 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
-			country_event = vr_usa.16
 		}
 	}
 
@@ -287,7 +290,6 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
-			country_event = vr_usa.16
 		}
 	}
 
@@ -306,7 +308,10 @@ focus_tree = {
 		}
 		available = {
 			has_government = communism
-			always = no
+			has_country_leader = {
+				ruling_only = yes
+				character = USA_william_foster
+			}
 		}
 		
 		bypass = {
@@ -318,7 +323,7 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
-			custom_effect_tooltip = "This isn't available in the developer's"
+			custom_effect_tooltip = "This isn't available in the development build of TPP's USA expansion."
 		}
 	}
 
@@ -467,7 +472,7 @@ focus_tree = {
 	}
 	focus = {
 		id = USA_reorganization_of_industry
-		icon = GFX_FRA_agro_industrial_federation
+		icon = GFX_focus_generic_industry_2
 		x = 3
 		y = 2
 		relative_position_id = USA_red_november
@@ -882,7 +887,7 @@ focus_tree = {
 	
 	focus = {
 		id = USA_towards_continental_union
-		icon = GFX_AUS_central_committee
+		icon = GFX_focus_PRC_the_central_committee
 		x = 1
 		y = 6
 		relative_position_id = USA_red_november
@@ -925,6 +930,10 @@ focus_tree = {
 		}
 		available = {
 			has_government = communism
+			has_country_leader = {
+				character = USA_earl_browder
+				ruling_only = yes
+			}
 		}
 		
 		bypass = {
@@ -936,6 +945,7 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
+			activate_advisor = USA_upton_sinclair_idea
 		}
 	}
 	
@@ -953,7 +963,7 @@ focus_tree = {
 			factor = 1
 		}
 		available = {
-
+			communism > 0.50
 		}
 		
 		bypass = {
@@ -965,6 +975,9 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
+			add_political_power = 50
+			add_war_support = 0.10
+			add_ideas = soviet_democracy
 		}
 	}
 	
@@ -980,7 +993,7 @@ focus_tree = {
 			factor = 1
 		}
 		available = {
-
+			communism > 0.60
 		}
 		prerequisite = {
 			focus = USA_lincolns_america
@@ -994,6 +1007,8 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
+			add_ideas = segregation1
+			add_ideas = USA_military_integration
 		}
 	}
 	
@@ -1020,6 +1035,7 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
+			add_ideas = USA_peoples_deal
 		}
 	}
 	
@@ -1070,6 +1086,7 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
+			add_ideas = USA_workplace_democracy
 		}
 	}
 	focus = {
@@ -1095,6 +1112,7 @@ focus_tree = {
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
 			USA_great_depression_level_down = yes
+			add_ideas = decentralized_planning
 		}
 	}
 	focus = {
@@ -1119,6 +1137,38 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
+			swap_ideas = {
+				remove_idea = USA_peoples_deal
+				add_idea = USA_peoples_deal_2
+			}
+			261 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			360 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			395 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			375 = {
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 	focus = {
@@ -1144,36 +1194,14 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
+			add_popularity = { ideology = fascism popularity = -0.1 }
+			add_popularity = { ideology = neutrality popularity = -0.1 }
 		}
 	}
 	
 	focus = {
 		id = USA_alliance_with_new_dealers
 		icon = GFX_focus_generic_social_democracy
-		x = 2
-		y = 3
-		relative_position_id = USA_the_workers_candidate
-		cost = 6
-		prerequisite = {
-			focus = USA_entrentch_the_popular_front
-		}
-		ai_will_do = {
-			factor = 1
-		}
-		available = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = {FOCUS_FILTER_POLITICAL}
-		completion_reward = {
-		}
-	}
-	focus = {
-		id = USA_suspend_the_persecution
-		icon = GFX_focus_AUS_lawmaking_leniency
 		x = 4
 		y = 3
 		relative_position_id = USA_the_workers_candidate
@@ -1193,36 +1221,52 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
+			set_party_name = {
+    		ideology = democratic
+    		long_name = "Democratic Commonwealth Party"
+    		name = "DCP"
+			}
+			set_party_name = {
+    		ideology = communism
+    		long_name = "Communist Party USA"
+    		name = "CPUSA"
+			}
+			add_political_power = party_popularity_100@democratic
+			add_popularity = { ideology = communism popularity = 0.05 }
+			add_popularity = { ideology = democratic popularity = 0.05 }
+			USA_congress_medium_support = yes
+		}
+	}
+	focus = {
+		id = USA_suspend_the_persecution
+		icon = GFX_focus_AUS_lawmaking_leniency
+		x = 2
+		y = 3
+		relative_position_id = USA_the_workers_candidate
+		cost = 6
+		prerequisite = {
+			focus = USA_entrentch_the_popular_front
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		available = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		completion_reward = {
+			add_popularity = { ideology = communism popularity = 0.05 }
+			activate_advisor = USA_max_eastman_idea
 		}
 	}
 	focus = {
 		id = USA_force_CIO_AFL_merger
 		icon = GFX_focus_ITA_corpo_volontari_della_liberta
 		x = 4
-		y = 4
-		relative_position_id = USA_the_workers_candidate
-		cost = 6
-		prerequisite = {
-			focus = USA_suspend_the_persecution
-		}
-		ai_will_do = {
-			factor = 1
-		}
-		available = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = no
-		search_filters = {FOCUS_FILTER_POLITICAL}
-		completion_reward = {
-		}
-	}
-	focus = {
-		id = USA_empower_the_voice_of_labor
-		icon = GFX_BBR_state_employement
-		x = 2
 		y = 4
 		relative_position_id = USA_the_workers_candidate
 		cost = 6
@@ -1241,6 +1285,33 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
+			add_popularity = { ideology = communism popularity = 0.08 }
+		}
+	}
+	focus = {
+		id = USA_empower_the_voice_of_labor
+		icon = GFX_focus_usa_union_representation_act
+		x = 2
+		y = 4
+		relative_position_id = USA_the_workers_candidate
+		cost = 6
+		prerequisite = {
+			focus = USA_suspend_the_persecution
+		}
+		ai_will_do = {
+			factor = 1
+		}
+		available = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = no
+		search_filters = {FOCUS_FILTER_POLITICAL}
+		completion_reward = {
+			add_popularity = { ideology = communism popularity = 0.05 }
+			USA_great_depression_level_down = yes
 		}
 	}
 	focus = {
@@ -1268,6 +1339,9 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
+			upgrade_labor_law = yes
+			upgrade_taxation_law = yes
+			upgrade_welfare_law = yes
 		}
 	}
 	focus = {
@@ -1295,6 +1369,8 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
+			custom_effect_tooltip = "This was supposed to replace the congress GUI with a unicameral legislature, but I did not have time to make it."
+			USA_congress_medium_support = yes
 		}
 	}
 	focus = {
@@ -1319,6 +1395,8 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
+			remove_ideas = USA_right_wing_civil_disobediance
+			add_political_power = 80
 		}
 	}
 	focus = {
@@ -1335,7 +1413,7 @@ focus_tree = {
 			factor = 1
 		}
 		available = {
-
+			communism > 0.70
 		}
 
 		cancel_if_invalid = yes
@@ -1343,6 +1421,9 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
+			set_country_flag = CanRemoveUndisturbedIsolation
+			custom_effect_tooltip = "This focus is required to remove Undisturbed Isolation."
+			add_political_power = 100 
 		}
 	}
 	focus = {
@@ -1368,6 +1449,7 @@ focus_tree = {
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
 			USA_great_depression_level_down = yes
+			add_ideas = USA_machine_and_supply_stations
 		}
 	}
 	focus = {
@@ -1457,7 +1539,14 @@ focus_tree = {
 		available_if_capitulated = no
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
-			set_cosmetic_tag = USA_PCA
+			create_wargoal = {
+				type = topple_government
+				target = GER
+			}
+			create_wargoal = {
+				type = topple_government
+				target = JAP
+			}
 		}
 	}
 	
@@ -1942,7 +2031,7 @@ focus_tree = {
 
 	focus = {
 		id = USA_christian_youth_movement
-		icon = GFX_youth_militias
+		icon = GFX_focus_CHL_the_scouts_monarchist_youth_organization
 		x = 4
 		y = 3
 		relative_position_id = USA_national_christian_state
@@ -2952,11 +3041,11 @@ focus_tree = {
 	focus = {
 		id = USA_limited_intervention
 		icon = GFX_goal_generic_territory_or_war
-		prerequisite = { focus = USA_continue_the_new_deal focus = USA_republicans_in_the_white_house }
+		prerequisite = { focus = USA_continue_the_new_deal focus = USA_republicans_in_the_white_house focus = USA_communism_as_american_apple_pie }
 		mutually_exclusive = { focus = USA_neutrality_act }
 		continue_if_invalid = yes
 		x = 4
-		y = 1
+		y = 2
 		relative_position_id = USA_continue_the_new_deal
 
 		cost = 6
@@ -2971,7 +3060,6 @@ focus_tree = {
 
 		available = {
 			congress_high_support_trigger = yes 
-			has_government = democratic
 			NOT = { has_idea_with_trait = fascist_demagogue }
 			NOT = { has_idea_with_trait = communist_revolutionary }
 		}
@@ -3039,7 +3127,6 @@ focus_tree = {
 		icon = GFX_goal_generic_propaganda
 		prerequisite = { focus = USA_limited_intervention }
 		available = {
-			has_government = democratic
 		}
 
 		bypass = {
@@ -3050,7 +3137,7 @@ focus_tree = {
 		relative_position_id = USA_limited_intervention
 		continue_if_invalid = yes
 		x = 0
-		y = 2
+		y = 1
 
 		cost = 6
 		#ai_will_do = {
@@ -3071,7 +3158,7 @@ focus_tree = {
 		id = USA_focus_on_europe
 		icon = GFX_focus_usa_focus_on_europe
 		x = 3
-		y = 3
+		y = 2
 		prerequisite = { focus = USA_war_propaganda focus = USA_arsenal_of_democracy }
 		relative_position_id = USA_limited_intervention
 
@@ -3128,7 +3215,7 @@ focus_tree = {
 			
 		}
 		x = -1
-		y = 3
+		y = 2
 		relative_position_id = USA_limited_intervention
 
 		cost = 6
@@ -3156,8 +3243,8 @@ focus_tree = {
 		id = USA_focus_on_asia
 		icon = GFX_focus_usa_focus_on_asia
 		x = 1
-		y = 3
-		prerequisite = { focus = USA_war_propaganda focus = USA_war_propaganda }
+		y = 2
+		prerequisite = { focus = USA_war_propaganda focus = USA_arsenal_of_democracy }
 		relative_position_id = USA_limited_intervention
 
 		cost = 6
@@ -3191,8 +3278,8 @@ focus_tree = {
 	focus = {
 		id = USA_black_chamber 
 		icon = GFX_goal_generic_radar
-		x = 2
-		y = 4
+		x = 3
+		y = 3
 		prerequisite = { focus = USA_focus_on_asia focus = USA_focus_on_europe }
 		relative_position_id = USA_limited_intervention
 		cost = 6
@@ -3249,7 +3336,6 @@ focus_tree = {
 
 		available_if_capitulated = yes
 		available = {
-			has_government = democratic
 		}
 		search_filters = {FOCUS_FILTER_RESEARCH}
 		completion_reward = {
@@ -3262,7 +3348,7 @@ focus_tree = {
 		prerequisite = { focus = USA_scientist_haven }
 		prerequisite = { focus = USA_black_chamber }
 		
-		x = 1
+		x = 0
 		y = 1
 		relative_position_id = USA_scientist_haven
 		cost = 6
@@ -3292,8 +3378,8 @@ focus_tree = {
 		id = USA_neutrality_act
 		icon = GFX_goal_generic_neutrality_focus
 		x = 8
-		y = 1
-		prerequisite = { focus = USA_continue_the_new_deal focus = USA_republicans_in_the_white_house }
+		y = 2
+		prerequisite = { focus = USA_continue_the_new_deal focus = USA_republicans_in_the_white_house focus = USA_communism_as_american_apple_pie }
 		mutually_exclusive = { focus = USA_limited_intervention }
 		relative_position_id = USA_continue_the_new_deal
 
@@ -3488,7 +3574,7 @@ focus_tree = {
 		icon = GFX_goal_support_democracy
 		prerequisite = { focus = USA_neutrality_act }
 		x = 0
-		y = 2
+		y = 1
 		relative_position_id = USA_neutrality_act
 
 
@@ -3497,7 +3583,15 @@ focus_tree = {
 			factor = 1
 		}
 		available = {
-			democratic > 0.95
+			OR = {
+				democratic > 0.95
+				AND = { 
+					democratic > 0.15
+					communism > 0.50
+				}
+			}
+			
+
 		}
 		bypass = {
 			AND = {
@@ -3623,7 +3717,10 @@ focus_tree = {
 				has_war = yes
 				has_war_support > 0.3
 			}
-			democratic > 0.95
+			OR = {
+				democratic > 0.95
+				communism > 0.70
+			}
 		}
 		continue_if_invalid = yes
 		x = 1
@@ -3647,7 +3744,7 @@ focus_tree = {
 					NOT = { has_idea = isolation }
 					NOT = { has_country_flag = USA_the_giant_wakes_added_civ_eco }
 				}
-				add_political_power = 100
+				upgrade_economy_law = yes
 			}
 			if = {
 				limit = {
@@ -4038,7 +4135,6 @@ focus_tree = {
 					free_building_slots = {
 						building = infrastructure
 						size > 2
-						include_locked = yes
 					}
 					OR = {
 						region = 117
@@ -4060,7 +4156,6 @@ focus_tree = {
 					free_building_slots = {
 						building = infrastructure
 						size > 2
-						include_locked = yes
 					}
 					OR = {
 						region = 117
@@ -6303,7 +6398,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 			date > 1936.11.8
 		}
 		
@@ -6333,7 +6428,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 		
 		bypass = {
@@ -6364,7 +6459,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 	
 
@@ -6396,7 +6491,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		select_effect = { 
@@ -6439,7 +6534,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -6467,7 +6562,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -6501,7 +6596,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 			has_completed_focus = USA_american_ubermensch_council
 		}
 
@@ -6531,7 +6626,7 @@ focus_tree = {
 		}
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -6571,7 +6666,7 @@ focus_tree = {
 		}
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -6606,7 +6701,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -6636,7 +6731,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -6665,7 +6760,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -6708,7 +6803,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -6740,7 +6835,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -6777,7 +6872,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 			has_completed_focus = USA_american_ubermensch_council
 		}
 
@@ -6815,7 +6910,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -6843,7 +6938,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -6873,7 +6968,7 @@ focus_tree = {
 		}
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -6909,7 +7004,7 @@ focus_tree = {
 		}
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -6941,7 +7036,7 @@ focus_tree = {
 		}
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -6976,7 +7071,7 @@ focus_tree = {
 		}
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -7008,7 +7103,7 @@ focus_tree = {
 		}
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 			277 = { is_controlled_by_ROOT_or_ally = yes }
 			276 = { is_controlled_by_ROOT_or_ally = yes }
 			126 = { is_controlled_by_ROOT_or_ally = yes }
@@ -7042,7 +7137,7 @@ focus_tree = {
 		}
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 			277 = { is_controlled_by_ROOT_or_ally = yes }
 			276 = { is_controlled_by_ROOT_or_ally = yes }
 			126 = { is_controlled_by_ROOT_or_ally = yes }
@@ -7120,7 +7215,7 @@ focus_tree = {
 		}
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -7349,7 +7444,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -7419,7 +7514,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -7452,7 +7547,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -7501,7 +7596,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 		}
 
 		cancel_if_invalid = yes
@@ -7530,7 +7625,7 @@ focus_tree = {
 
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 			has_completed_focus = USA_light_of_civilization
 			277 = { is_controlled_by_ROOT_or_ally = yes }
 			276 = { is_controlled_by_ROOT_or_ally = yes }
@@ -7568,7 +7663,7 @@ focus_tree = {
 		}
 		available = {
 			has_government = fascism
-			has_country_leader = { ruling_only = yes character = USA_ezra_pound }
+			has_country_leader = { ruling_only = yes character = USA_Ezra_Pound }
 			has_war = no
 			277 = { is_controlled_by_ROOT_or_ally = yes }
 			276 = { is_controlled_by_ROOT_or_ally = yes }

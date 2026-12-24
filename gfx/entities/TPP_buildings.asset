@@ -1,0 +1,27 @@
+# The Pound Presidency - map entities for the mod's state buildings.
+# Each building needs an entity named "building_<building key>"; these reuse vanilla meshes.
+
+entity = {
+	name = "building_farm"
+	pdxmesh = "building_fuel_silo_mesh"
+
+	scale = 2.0
+}
+
+entity = {
+	name = "building_ore_refinery"
+	pdxmesh = "building_oil_refinery"
+
+	locator = { name = "damage_locator_01"	position = { 0.4 0.4 -0.1 } }
+	locator = { name = "damage_locator_02"	position = { -1.4 0.2 0.2 } }
+	locator = { name = "damage_locator_03"	position = { -0.0 0.5 -1.2 } }
+
+	default_state = "idle"
+	state = { name = "idle"
+	}
+	state = { name = "damaged"
+		event = { time = 0.1 node="damage_locator_01" particle = "building_damaged_particle" }
+		event = { time = 0.1 node="damage_locator_02" particle = "building_damaged_particle" }
+		event = { time = 0.1 node="damage_locator_03" particle = "building_damaged_particle" }
+	}
+}

@@ -136,7 +136,7 @@ equipments = {
 		
 		build_cost_ic = 1800
 		resources = {
-			steel = 1
+			steel = 2
 		}
 		
 		manpower = 600
@@ -244,12 +244,12 @@ equipments = {
 		build_cost_ic = 2000
 		reliability = 0.90
 		max_strength = 120
-		naval_range = 4000
+		naval_range = 3500
 		sub_detection = 2
 		naval_dominance_factor = 130
-		manpower = 1200
+		manpower = 1000
 		resources = {
-			steel = 2
+			steel = 3
 			coal = 1
 		}
 		module_slots = {
@@ -330,9 +330,9 @@ equipments = {
 		parent = ship_hull_cruiser_3
 		naval_speed = 33
 		reliability = 0.95
-		manpower = 1400
+		manpower = 1200
 		build_cost_ic = 2100
-		naval_range = 4500
+		naval_range = 4000
 		max_strength = 130
 		sub_detection = 2.5
 		naval_dominance_factor = 150
@@ -441,7 +441,7 @@ equipments = {
 		naval_speed = 29
 		reliability = 0.8
 		resources = {
-			coal = 1
+			#oil = 1
 			steel = 2
 		}
 	}
@@ -490,7 +490,7 @@ equipments = {
 		}
 		build_cost_ic = 1650
 		resources = {
-			coal = 1
+			#oil = 1
 			steel = 3
 		}
 		manpower = 800
@@ -541,7 +541,7 @@ equipments = {
 		}
 		build_cost_ic = 1700
 		resources = {
-			coal = 2
+			#oil = 2
 			steel = 3
 		}
 		manpower = 960
@@ -593,7 +593,7 @@ equipments = {
 		}
 		build_cost_ic = 2000
 		resources = {
-			coal = 2
+			#oil = 2
 			steel = 4
 			chromium = 1
 		}
@@ -710,7 +710,7 @@ equipments = {
 		
 		build_cost_ic = 2200
 		resources = {
-			coal = 1
+			#oil = 1
 			steel = 3
 		}
 		
@@ -760,7 +760,7 @@ equipments = {
 
 		build_cost_ic = 2600
 		resources = {
-			coal = 1
+			#oil = 1
 			steel = 4
 		}		
 		manpower = 1700
@@ -810,7 +810,7 @@ equipments = {
 
 		build_cost_ic = 3000
 		resources = {
-			coal = 2
+			#oil = 2
 			steel = 4
 		}		
 		manpower = 1900
@@ -861,7 +861,7 @@ equipments = {
 
 		build_cost_ic = 3400
 		resources = {
-			coal = 2
+			#oil = 2
 			steel = 5
 			chromium = 1
 		}		
@@ -981,7 +981,7 @@ equipments = {
 		
 		build_cost_ic = 1700
 		resources = {
-			coal = 2
+			#oil = 2
 			steel = 2
 		}
 		
@@ -1066,7 +1066,7 @@ equipments = {
 		naval_speed = 30
 		reliability = 0.9
 		
-		naval_range = 4000
+		naval_range = 3500
 		naval_dominance_factor = 120
 		max_strength = 140		
 		
@@ -1074,11 +1074,11 @@ equipments = {
 		
 		build_cost_ic = 1700
 		resources = {
-			coal = 2
+			#oil = 2
 			steel = 3
 		}
 		
-		manpower = 960
+		manpower = 900
 	}
 	ship_hull_cruiser_panzerschiff = {
 		abbreviation = "hbf"
@@ -1086,15 +1086,16 @@ equipments = {
 		visual_level = 0
 		archetype = ship_hull_cruiser
 		priority = 1850
-		manpower = 1800
-		build_cost_ic = 3500
+		manpower = 1200
+		build_cost_ic = 2800
 		naval_speed = 23
-		surface_visibility = 22
+		surface_visibility = 18
 		naval_range = 7500
 		max_strength = 220
 		naval_dominance_factor = 130
 		resources = {
 			steel = 3
+			chromium = 1
 		}
 		module_slots = {
 			fixed_ship_battery_slot = {
@@ -1149,17 +1150,18 @@ equipments = {
 		archetype = ship_hull_cruiser
 		priority = 1850
 		
-		manpower = 1800
-		build_cost_ic = 3500
+		manpower = 1000
+		build_cost_ic = 1500
 		resources = {
-			steel = 3
+			steel = 2
 		}
 
 		hg_attack = 0
 		naval_speed = 20
 		reliability = 0.80
-		surface_visibility = 20
-		naval_range = 1500
+		surface_visibility = 16
+		max_strength = 110
+		naval_range = 2000
 		naval_dominance_factor = 100
 		module_slots = {
 			fixed_ship_battery_slot = {

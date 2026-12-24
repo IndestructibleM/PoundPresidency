@@ -13,7 +13,7 @@ every_possible_country = {
 			available = { has_government = democratic }
 		}
 		portraits = {
-			army = { small = GFX_idea_generic_empowered_legislature }
+			army = { small = GFX_idea_generic_political_advisor_europe_1 }
 		}
 	}
 	generate_character = {
@@ -28,7 +28,7 @@ every_possible_country = {
 			can_be_fired = no
 		}
 		portraits = {
-			army = { small = GFX_idea_generic_empowered_executive }
+			army = { small = GFX_idea_generic_political_advisor_europe_2 }
 		}
 	}
 	generate_character = {
@@ -42,7 +42,7 @@ every_possible_country = {
 			available = { has_government = neutrality }
 		}
 		portraits = {
-			army = { small = GFX_idea_generic_empowered_trade_unions }
+			army = { small = GFX_idea_generic_political_advisor_europe_3 }
 		}
 	}
 	generate_character = {
@@ -57,7 +57,7 @@ every_possible_country = {
 			available = { OR = { has_government = fascism } }
 		}
 		portraits = {
-			army = { small = GFX_idea_generic_empowered_trade_unions }
+			army = { small = GFX_idea_generic_political_advisor_europe_3 }
 		}
 	}
 }

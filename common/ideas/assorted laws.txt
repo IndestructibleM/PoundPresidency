@@ -75,7 +75,7 @@ ideas = {
 		}
 		central_planning = {
 			name = "Central Planning"
-			picture = GFX_eng_spirit_of_the_industrial_revolution
+			picture = eng_spirit_of_the_industrial_revolution
 			cost = 100
 			cancel_if_invalid = yes
 			available = {
@@ -483,7 +483,6 @@ ideas = {
 		taxation = {
 			law = yes
 			use_list_view = yes
-			removal_cost = -1
 			taxation1 = {
 				name = taxation1
 				level = 1
@@ -570,7 +569,6 @@ ideas = {
 		welfare = {
 			law = yes
 			use_list_view = yes
-			removal_cost = -1
 
 			welfare1 = {
 				name = welfare1
@@ -657,7 +655,6 @@ ideas = {
 		labor_regulations = {
 		law = yes
 		use_list_view = yes
-		removal_cost = -1
 
 		labor1 = {
 			name = labor1
@@ -745,7 +742,6 @@ ideas = {
 		education_development = {
 		law = yes
 		use_list_view = yes
-		removal_cost = -1
 
 		education1 = {
 			name = education1
@@ -851,7 +847,6 @@ ideas = {
 		segregation = {
 		law = yes
 		use_list_view = yes
-		removal_cost = -1
 
 		segregation1 = {
 			name = segregation1
@@ -937,7 +932,6 @@ ideas = {
 		religion_status = {
 		law = yes
 		use_list_view = yes
-		removal_cost = -1
 
 		religion1 = {
 			name = religion1

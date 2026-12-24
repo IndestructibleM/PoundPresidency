@@ -330,8 +330,9 @@ USA_fight_for_western_civilization = {
 		cost = 100
 		modifier = { consumer_goods_expected_value = 0.5 political_power_cost = 1}
 		remove_effect = {
-			every_claimed_state = {
-				add_core_of = FROM
+			every_state = {
+				limit = { is_claimed_by = ROOT }
+				add_core_of = ROOT
 			}
 		}
 	}

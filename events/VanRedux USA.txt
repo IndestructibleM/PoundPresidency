@@ -177,6 +177,30 @@ country_event = {
 	}
 }
 
+country_event = {
+	id = vr_usa.8
+	title = vr_usa.8.t
+	desc = desc.temp.d
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = { 
+		name = vr_usa.8.a
+		add_popularity = { ideology = democratic popularity = 0.04 }
+		add_popularity = { ideology = communism popularity = 0.06 }
+		add_political_power = 60
+		promote_character = USA_earl_browder
+	}
+
+	option = { 
+		name = vr_usa.8.b
+		add_political_power = 15
+		add_popularity = { ideology = communism popularity = 0.08 }
+		add_political_power = 30
+		promote_character = USA_william_foster
+	}
+}
+
 
 country_event = {
 	id = vr_usa.30

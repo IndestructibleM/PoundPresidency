@@ -28,11 +28,23 @@ characters = {
 		name = "Smedley D. Butler"
 		portraits = {
 			civilian = {
-				large = "gfx/leaders/USA/Portrait_Smedley_Butler.png"
+				large = "gfx/leaders/USA/Portrait_USA_Generic_land_1.dds"
 			}
 		}
 		country_leader = {
 			ideology = moderatism
+		}
+	}
+	
+	USA_william_foster = {
+		name = USA_william_foster
+		portraits = {
+			civilian = {
+				large = "gfx/leaders/USA/Portrait_USA_Generic_land_1.dds"
+			}
+		}
+		country_leader = {
+			ideology = leninism
 		}
 	}
 	
@@ -79,7 +91,7 @@ characters = {
 		name = "Empowered Legislature"
 		portraits = {
 			civilian = {
-				small = "gfx/interface/advisors/Generic_SIC.png"
+				small = GFX_idea_generic_political_advisor_europe_1
 			}
 		}
 		advisor = {
@@ -94,7 +106,7 @@ characters = {
 		name = "Empowered Executive"
 		portraits = {
 			civilian = {
-				small = "gfx/interface/advisors/Generic_SIC.png"
+				small = GFX_idea_generic_political_advisor_europe_1
 			}
 		}
 		advisor = {
@@ -109,7 +121,7 @@ characters = {
 		name = "Supreme Soviet"
 		portraits = {
 			civilian = {
-				small = "gfx/interface/advisors/Generic_SIC.png"
+				small = GFX_idea_generic_political_advisor_europe_1
 			}
 		}
 		advisor = {
@@ -124,7 +136,7 @@ characters = {
 		name = "Leader Principle"
 		portraits = {
 			civilian = {
-				small = "gfx/interface/advisors/Generic_SIC.png"
+				small = GFX_idea_generic_political_advisor_europe_1
 			}
 		}
 		advisor = {
@@ -278,10 +290,8 @@ characters = {
 		name = "Filippo T. Marinetti"
 		portraits = {
 			civilian = {
-				small = "gfx/interface/advisors/ITA/ITA_filippo_marinetti.png"
-			}
-			civilian = {
 				large = "gfx/leaders/ITA/Portrait_filippo_marinetti.png"
+				small = GFX_idea_generic_political_advisor_europe_2
 			}
 		}
 		country_leader = {
@@ -347,11 +357,8 @@ characters = {
 		advisor = {
 			slot = political_advisor
 			idea_token = USA_max_eastman_idea
-			visible = {
-				always = no
-			}
 			available = {
-				always = no
+				has_completed_focus = USA_communism_as_american_apple_pie
 			}
 			traits = { IRQ_poet_of_freedom }
 		}

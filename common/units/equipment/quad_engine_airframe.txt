@@ -268,4 +268,4 @@ equipments = {
 		air_agility = 10
 		air_defence = 20
 	}
-}
+}
